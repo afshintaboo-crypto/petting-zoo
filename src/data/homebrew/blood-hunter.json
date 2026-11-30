@@ -1,0 +1,269 @@
+{
+  "name": "Blood Hunter (2024 Modernized)",
+  "sourceTag": "homebrew",
+  "classes": [
+    {
+      "id": "blood-hunter",
+      "name": "Blood Hunter",
+      "source": "Homebrew",
+      "sourceTag": "homebrew",
+      "description": "A grim warrior who sacrifices their own vitality to infuse weapons with hemocraft rites and bind foes with blood curses.",
+      "hitDie": 10,
+      "primaryAbilities": ["STR", "DEX", "INT"],
+      "savingThrowProficiencies": ["DEX", "INT"],
+      "armorTraining": ["Light", "Medium", "Shields"],
+      "weaponProficiencies": ["Simple", "Martial"],
+      "skillChoices": {
+        "count": 3,
+        "options": [
+          "Acrobatics",
+          "Arcana",
+          "Athletics",
+          "History",
+          "Insight",
+          "Investigation",
+          "Religion",
+          "Survival"
+        ]
+      },
+      "asiLevels": [4, 8, 12, 16, 19],
+      "spellcasting": null,
+      "resourcePools": [
+        {
+          "id": "blood-maledict",
+          "name": "Blood Maledict",
+          "minLevel": 1,
+          "maxByLevel": [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4],
+          "resetOn": "short",
+          "description": "Invoke or amplify a Blood Curse. Regains all expended uses on a Short or Long Rest."
+        },
+        {
+          "id": "brand-of-castigation",
+          "name": "Brand of Castigation",
+          "minLevel": 6,
+          "max": 1,
+          "resetOn": "short",
+          "description": "Brand a creature hit by your Crimson Rite weapon. Regains on a Short or Long Rest."
+        }
+      ],
+      "startingEquipmentOptions": [
+        {
+          "label": "Option A",
+          "items": [
+            "Studded Leather Armor",
+            "Shortsword",
+            "Longbow",
+            "Arrows (20)",
+            "Explorer's Pack"
+          ],
+          "gold": 15
+        },
+        {
+          "label": "Option B",
+          "items": [
+            "Scale Mail",
+            "Greatsword",
+            "Daggers (2)",
+            "Explorer's Pack"
+          ],
+          "gold": 10
+        },
+        {
+          "label": "Option C",
+          "items": [],
+          "gold": 150
+        }
+      ],
+      "subclasses": [
+        {
+          "id": "order-of-the-ghostslayer",
+          "name": "Order of the Ghostslayer",
+          "sourceTag": "homebrew",
+          "description": "Hunters of the undead and incorporeal horrors who channel radiant hemocraft to sever spirits from the mortal world.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Rite of the Dawn",
+              "description": "You learn the Rite of the Dawn (Radiant damage). While active, your weapon sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet, you have Resistance to Necrotic damage, and your Crimson Rite deals an extra hemocraft die of Radiant damage against Undead."
+            },
+            {
+              "level": 3,
+              "name": "Curse Specialist",
+              "description": "You gain one additional use of Blood Maledict per Short or Long Rest, and your Blood Curses can affect any creature, even those without blood or that are normally immune to the Charmed or Frightened conditions."
+            },
+            {
+              "level": 7,
+              "name": "Ethereal Step",
+              "description": "At the start of your turn, if you aren't Incapacitated, you can step into the Ethereal Plane as a Bonus Action. You can move through other creatures and objects as if they were Difficult Terrain until the end of your turn, taking 1d10 Force damage if you end your turn inside an object. You can use this a number of times equal to your Intelligence modifier (minimum 1) per Long Rest."
+            },
+            {
+              "level": 11,
+              "name": "Brand of Sundering",
+              "description": "When you damage a branded creature with a Crimson Rite weapon, it takes an extra hemocraft die of Radiant damage, and its Speed cannot be increased while branded. In addition, the branded creature can't move through creatures or objects."
+            },
+            {
+              "level": 15,
+              "name": "Blood Curse of the Exorcist",
+              "description": "You gain the Blood Curse of the Exorcist: as a Bonus Action, choose a creature within 30 feet that is Charmed, Frightened, or possessed; that condition ends immediately. Amplified: the creature causing the condition takes 3d6 Psychic damage and must succeed on a Wisdom saving throw or be Stunned until the end of your next turn."
+            },
+            {
+              "level": 18,
+              "name": "Rite Revival",
+              "description": "When you are reduced to 0 Hit Points while you have an active Crimson Rite, you can end the rite immediately (no action required) to drop to 1 Hit Point instead and regain Hit Points equal to twice your Blood Hunter level. Once used, you can't use this feature again until you finish a Long Rest."
+            }
+          ]
+        },
+        {
+          "id": "order-of-the-mutant",
+          "name": "Order of the Mutant",
+          "sourceTag": "homebrew",
+          "description": "Alchemical hunters who brew volatile mutagens to warp their own physiology for unmatched combat adaptation.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Mutagencraft",
+              "description": "You gain proficiency with Alchemist's Supplies and learn 4 mutagen formulas (such as Potency, Celerity, Sagacity, Shielding, or Precision). When you finish a Short or Long Rest, you can brew 1 mutagen (2 at level 7, 3 at level 13). Consuming a mutagen as a Bonus Action grants its benefit and imposes its side effect until your next Short or Long Rest."
+            },
+            {
+              "level": 7,
+              "name": "Strange Metabolism",
+              "description": "You gain Immunity to Poison damage and the Poisoned condition. Once per Long Rest, as a Bonus Action, you can suppress the negative side effect of one active mutagen for 1 minute."
+            },
+            {
+              "level": 11,
+              "name": "Brand of Axiom",
+              "description": "Your Brand of Castigation forces invisible or shapechanged creatures to reveal their true form: the branded creature can't benefit from the Invisible condition, and any illusion or polymorph effect on it is suppressed while it takes your Crimson Rite damage."
+            },
+            {
+              "level": 15,
+              "name": "Blood Curse of Corrosion",
+              "description": "You gain the Blood Curse of Corrosion: as a Bonus Action, force a creature within 30 feet to make a Constitution saving throw or become Poisoned for 1 minute (repeating the save at the end of each of its turns). Amplified: the target also suffers Vulnerability to Poison damage while Poisoned by this curse."
+            },
+            {
+              "level": 18,
+              "name": "Exalted Mutation",
+              "description": "Your mastery of alchemical physiology lets you flush and replace mutagens mid-battle: as a Bonus Action, you can end one active mutagen and immediately consume another mutagen you have brewed, or regain one expended mutagen slot once per Long Rest."
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "level": 1,
+          "name": "Hunter's Bane",
+          "description": "You have Advantage on Wisdom (Survival) checks to track Fey, Fiends, and Undead, and on Intelligence checks to recall information about them. Your hemocraft save DC equals 8 + your Proficiency Bonus + your Intelligence modifier."
+        },
+        {
+          "level": 1,
+          "name": "Blood Maledict",
+          "description": "You learn one Blood Curse (such as Binding, Bloated Agony, or Eyeless). As a Bonus Action or Reaction (per the curse), invoke it within 30 feet. You can amplify a curse by taking Necrotic damage equal to one roll of your hemocraft die (1d4 at Lv 1, 1d6 at Lv 5, 1d8 at Lv 11, 1d10 at Lv 17), which cannot be reduced. You have 1 use per Short or Long Rest (2 at Lv 6, 3 at Lv 13, 4 at Lv 17)."
+        },
+        {
+          "level": 1,
+          "name": "Weapon Mastery",
+          "description": "Your martial training allows you to use the Weapon Mastery properties of two kinds of Simple or Martial weapons of your choice. You can change your chosen weapons whenever you finish a Long Rest."
+        },
+        {
+          "level": 2,
+          "name": "Fighting Style",
+          "description": "You gain a Fighting Style feat of your choice (such as Archery, Defense, Dueling, or Two-Weapon Fighting)."
+        },
+        {
+          "level": 2,
+          "name": "Crimson Rite",
+          "description": "As a Bonus Action, imbue a weapon you hold with a Primal Rite (Flame, Frozen, or Storm) by taking Necrotic damage equal to one roll of your hemocraft die (1d4, scaling to 1d6 at Lv 5, 1d8 at Lv 11, 1d10 at Lv 17). While active, hits with the weapon deal extra damage equal to your hemocraft die of the rite's type until your next Short or Long Rest."
+        },
+        {
+          "level": 3,
+          "name": "Blood Hunter Order",
+          "description": "You commit to a Blood Hunter Order subclass (Order of the Ghostslayer or Order of the Mutant), gaining specialized hemocraft features at levels 3, 7, 11, 15, and 18."
+        },
+        {
+          "level": 4,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 5,
+          "name": "Extra Attack",
+          "description": "You can attack twice instead of once whenever you take the Attack action on your turn. Your hemocraft die increases to 1d6."
+        },
+        {
+          "level": 6,
+          "name": "Brand of Castigation",
+          "description": "When you damage a creature with a Crimson Rite weapon, you can sear it with an arcane brand (no action required, 1/Short or Long Rest). You always know the branded creature's direction within 1 mile, and whenever it damages you or an ally within 5 feet of it, it takes Psychic damage equal to your Intelligence modifier (minimum 1). You also gain a second use of Blood Maledict."
+        },
+        {
+          "level": 7,
+          "name": "Order Feature",
+          "description": "You gain a feature from your Blood Hunter Order subclass (Ethereal Step or Strange Metabolism) and learn one additional Primal or Esoteric Rite."
+        },
+        {
+          "level": 8,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 9,
+          "name": "Grim Psychometry",
+          "description": "You can spend 10 minutes meditating over an object or location to sense lingering emotional echoes and traumatic history over the past days equal to your Blood Hunter level, gaining Advantage on Investigation or Arcana checks regarding those events."
+        },
+        {
+          "level": 10,
+          "name": "Dark Augmentation",
+          "description": "Your Speed increases by 5 feet, and you add your Intelligence modifier (minimum +1) to Strength, Dexterity, and Constitution saving throws."
+        },
+        {
+          "level": 11,
+          "name": "Hemocraft Mastery",
+          "description": "Your hemocraft die increases to 1d8, and your Order's brand feature upgrades (Brand of Sundering or Brand of Axiom)."
+        },
+        {
+          "level": 12,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 13,
+          "name": "Brand of Tethering",
+          "description": "The Psychic damage from Brand of Castigation increases to twice your Intelligence modifier (minimum 2). A branded creature cannot take the Dash action, and if it attempts to teleport or leave its current plane, it takes 4d6 Psychic damage and must succeed on a Wisdom save or the attempt fails. You gain a third use of Blood Maledict."
+        },
+        {
+          "level": 14,
+          "name": "Hardened Soul",
+          "description": "You have Advantage on saving throws against being Charmed or Frightened, and you learn an Esoteric Rite (Rite of the Dead, Rite of the Oracle, or Rite of the Roar)."
+        },
+        {
+          "level": 15,
+          "name": "Order Feature",
+          "description": "You gain your Order's level 15 Blood Curse feature (Exorcist or Corrosion)."
+        },
+        {
+          "level": 16,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 17,
+          "name": "Sanguine Precision",
+          "description": "Your hemocraft die increases to 1d10, you gain a fourth use of Blood Maledict, and once per turn when you miss with a Crimson Rite weapon attack, you can take 1d10 Necrotic damage to reroll the attack."
+        },
+        {
+          "level": 18,
+          "name": "Order Feature",
+          "description": "You gain your Order's level 18 pinnacle feature (Rite Revival or Exalted Mutation)."
+        },
+        {
+          "level": 19,
+          "name": "Epic Boon",
+          "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 20,
+          "name": "Sanguine Mastery",
+          "description": "Once per turn, whenever a Blood Hunter feature requires you to roll a hemocraft die, you can roll twice and choose either result. In addition, whenever you score a Critical Hit with a Crimson Rite weapon, you regain one expended use of Blood Maledict."
+        }
+      ]
+    }
+  ]
+}

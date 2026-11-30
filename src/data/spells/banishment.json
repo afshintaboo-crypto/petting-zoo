@@ -1,0 +1,16 @@
+{
+  "id": "banishment",
+  "name": "Banishment",
+  "source": "SRD 5.2",
+  "level": 4,
+  "school": "Abjuration",
+  "castingTime": "Action",
+  "range": "30 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a pentacle" },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Cleric", "Paladin", "Sorcerer", "Warlock", "Wizard"],
+  "description": "One creature that you can see within range must succeed on a Charisma saving throw or be transported to a harmless demiplane for the duration. While there, the target has the Incapacitated condition.",
+  "higherLevel": "You can target one additional creature for each spell slot level above 4."
+}

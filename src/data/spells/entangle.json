@@ -1,0 +1,15 @@
+{
+  "id": "entangle",
+  "name": "Entangle",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "90 feet",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Druid", "Ranger"],
+  "description": "Grasping plants sprout from the ground in a 20-foot Square within range. For the duration, these plants turn the ground in the area into Difficult Terrain. Each creature in the area when you cast the spell must succeed on a Strength saving throw or have the Restrained condition until the spell ends."
+}

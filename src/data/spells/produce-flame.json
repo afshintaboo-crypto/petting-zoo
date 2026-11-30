@@ -1,0 +1,16 @@
+{
+  "id": "produce-flame",
+  "name": "Produce Flame",
+  "source": "SRD 5.2",
+  "level": 0,
+  "school": "Conjuration",
+  "castingTime": "Bonus Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "10 minutes",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Druid"],
+  "description": "A flickering flame appears in your hand, shedding Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. You can take a Magic action to hurl the flame at a creature or object within 60 feet, making a ranged spell attack for 1d8 Fire damage.",
+  "higherLevel": "The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8)."
+}

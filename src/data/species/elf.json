@@ -1,0 +1,55 @@
+{
+  "id": "elf",
+  "name": "Elf",
+  "source": "SRD 5.2",
+  "creatureType": "Humanoid",
+  "sizeOptions": ["Medium"],
+  "speed": 30,
+  "darkvision": 60,
+  "description": "Created by the god Corellon, elves are long-lived beings touched by the Feywild and attuned to distinct magical lineages.",
+  "traits": [
+    {
+      "name": "Darkvision",
+      "description": "You have Darkvision with a range of 60 feet."
+    },
+    {
+      "name": "Elven Lineage",
+      "description": "You are part of a lineage that grants you supernatural abilities. Choose a lineage (Drow, High Elf, or Wood Elf) and Intelligence, Wisdom, or Charisma as your spellcasting ability for spells gained from it."
+    },
+    {
+      "name": "Fey Ancestry",
+      "description": "You have Advantage on saving throws you make to avoid or end the Charmed condition."
+    },
+    {
+      "name": "Keen Senses",
+      "description": "You have proficiency in the Insight, Perception, or Survival skill."
+    },
+    {
+      "name": "Trance",
+      "description": "You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness."
+    }
+  ],
+  "lineages": [
+    {
+      "id": "drow",
+      "name": "Drow",
+      "level1Benefit": "The range of your Darkvision increases to 120 feet, and you know the Dancing Lights cantrip.",
+      "level3Spell": "Faerie Fire",
+      "level5Spell": "Darkness"
+    },
+    {
+      "id": "high-elf",
+      "name": "High Elf",
+      "level1Benefit": "You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list.",
+      "level3Spell": "Detect Magic",
+      "level5Spell": "Misty Step"
+    },
+    {
+      "id": "wood-elf",
+      "name": "Wood Elf",
+      "level1Benefit": "Your Speed increases to 35 feet, and you know the Druidcraft cantrip.",
+      "level3Spell": "Longstrider",
+      "level5Spell": "Pass without Trace"
+    }
+  ]
+}

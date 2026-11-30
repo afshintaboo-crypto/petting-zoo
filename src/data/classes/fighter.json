@@ -1,0 +1,199 @@
+{
+  "id": "fighter",
+  "name": "Fighter",
+  "source": "SRD 5.2",
+  "description": "A master of martial combat, skilled with a variety of weapons, armor, and battlefield techniques.",
+  "hitDie": 10,
+  "primaryAbilities": ["STR", "DEX"],
+  "savingThrowProficiencies": ["STR", "CON"],
+  "armorTraining": ["Light", "Medium", "Heavy", "Shields"],
+  "weaponProficiencies": ["Simple", "Martial"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Acrobatics",
+      "Animal Handling",
+      "Athletics",
+      "History",
+      "Insight",
+      "Intimidation",
+      "Persuasion",
+      "Perception",
+      "Survival"
+    ]
+  },
+  "asiLevels": [4, 6, 8, 12, 14, 16, 19],
+  "subclasses": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "description": "Focuses on raw physical excellence, expanded critical hit ranges, and athletic prowess.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Improved Critical",
+          "description": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20."
+        },
+        {
+          "level": 3,
+          "name": "Remarkable Athlete",
+          "description": "You have Advantage on Initiative rolls and Strength (Athletics) checks. Immediately after scoring a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks."
+        },
+        {
+          "level": 7,
+          "name": "Additional Fighting Style",
+          "description": "You gain another Fighting Style feat of your choice."
+        },
+        {
+          "level": 10,
+          "name": "Heroic Warrior",
+          "description": "During combat, you can give yourself Heroic Inspiration whenever you start your turn without it."
+        },
+        {
+          "level": 15,
+          "name": "Superior Critical",
+          "description": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 18–20 on the d20."
+        },
+        {
+          "level": 18,
+          "name": "Survivor",
+          "description": "You gain Defy Death (Advantage on Death Saving Throws, and 18–20 counts as a 20) and Heroic Rally (regain 5 + CON modifier HP at the start of your turn if Bloodied)."
+        }
+      ]
+    }
+  ],
+  "spellcasting": null,
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Chain Mail",
+        "Greatsword",
+        "Flail",
+        "Javelins (8)",
+        "Dungeoneer's Pack"
+      ],
+      "gold": 4
+    },
+    {
+      "label": "Option B",
+      "items": [
+        "Studded Leather Armor",
+        "Scimitar",
+        "Shortsword",
+        "Longbow",
+        "Arrows (20)",
+        "Quiver",
+        "Dungeoneer's Pack"
+      ],
+      "gold": 11
+    },
+    {
+      "label": "Option C",
+      "items": [],
+      "gold": 155
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Fighting Style",
+      "description": "You gain a Fighting Style feat of your choice (Defense is recommended)."
+    },
+    {
+      "level": 1,
+      "name": "Second Wind",
+      "description": "As a Bonus Action, you can regain Hit Points equal to 1d10 plus your Fighter level. You can use this feature twice, regaining one expended use on a Short Rest and all expended uses on a Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Weapon Mastery",
+      "description": "Your training with weapons allows you to use the mastery properties of three kinds of Simple or Martial weapons of your choice."
+    },
+    {
+      "level": 2,
+      "name": "Action Surge",
+      "description": "On your turn, you can take one additional action, except the Magic action. Once you use this feature, you can't do so again until you finish a Short or Long Rest."
+    },
+    {
+      "level": 2,
+      "name": "Tactical Mind",
+      "description": "When you fail an ability check, you can expend a use of Second Wind to roll 1d10 and add it to the check, potentially turning the failure into a success."
+    },
+    {
+      "level": 3,
+      "name": "Fighter Subclass",
+      "description": "You gain a Fighter subclass of your choice, granting specialized martial features."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Extra Attack",
+      "description": "You can attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 5,
+      "name": "Tactical Shift",
+      "description": "Whenever you activate your Second Wind with a Bonus Action, you can move up to half your Speed without provoking Opportunity Attacks."
+    },
+    {
+      "level": 6,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Indomitable",
+      "description": "If you fail a saving throw, you can reroll it with a bonus equal to your Fighter level. You must use the new roll."
+    },
+    {
+      "level": 9,
+      "name": "Tactical Master",
+      "description": "When you attack with a weapon whose mastery property you can use, you can replace that property with the Push, Sap, or Slow property for that attack."
+    },
+    {
+      "level": 11,
+      "name": "Two Extra Attacks",
+      "description": "You can attack three times instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 13,
+      "name": "Studied Attacks",
+      "description": "If you make an attack roll against a creature and miss, you have Advantage on your next attack roll against that creature before the end of your next turn."
+    },
+    {
+      "level": 14,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Three Extra Attacks",
+      "description": "You can attack four times instead of once whenever you take the Attack action on your turn."
+    }
+  ]
+}

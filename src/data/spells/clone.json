@@ -1,0 +1,15 @@
+{
+  "id": "clone",
+  "name": "Clone",
+  "source": "SRD 5.2",
+  "level": 8,
+  "school": "Necromancy",
+  "castingTime": "1 hour",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "a diamond worth 1,000+ GP, which the spell consumes, and a vessel worth 2,000+ GP" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Wizard"],
+  "description": "You touch a creature or at least 1 cubic inch of its flesh. An inert duplicate forms inside the vessel over 120 days; if the original creature dies, its soul transfers to the clone, provided the soul is free and willing to return."
+}

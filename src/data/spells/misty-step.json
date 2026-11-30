@@ -1,0 +1,15 @@
+{
+  "id": "misty-step",
+  "name": "Misty Step",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Conjuration",
+  "castingTime": "Bonus Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Warlock", "Wizard"],
+  "description": "Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space that you can see."
+}

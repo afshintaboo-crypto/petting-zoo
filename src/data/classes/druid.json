@@ -1,0 +1,192 @@
+{
+  "id": "druid",
+  "name": "Druid",
+  "source": "SRD 5.2",
+  "description": "A guardian of the natural world who channels primal magic and assumes the forms of beasts through Wild Shape.",
+  "hitDie": 8,
+  "primaryAbilities": ["WIS"],
+  "savingThrowProficiencies": ["INT", "WIS"],
+  "armorTraining": ["Light", "Shields"],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcana",
+      "Animal Handling",
+      "Insight",
+      "Medicine",
+      "Nature",
+      "Perception",
+      "Religion",
+      "Survival"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "land",
+      "name": "Circle of the Land",
+      "description": "Draws primal power from specific terrains (Arid, Polar, Temperate, or Tropical), gaining terrain spells and natural recovery.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Circle of the Land Spells",
+          "description": "Whenever you finish a Long Rest, choose a terrain (Arid, Polar, Temperate, or Tropical) to gain its always-prepared Circle Spells."
+        },
+        {
+          "level": 3,
+          "name": "Land's Aid",
+          "description": "As a Magic action, expend a use of Wild Shape to create a 10-foot-radius Sphere of flowers and thorns within 60 feet, dealing 2d6 Necrotic damage to enemies and healing one ally for 2d6 HP."
+        },
+        {
+          "level": 6,
+          "name": "Natural Recovery",
+          "description": "Cast one of your Circle Spells without expending a spell slot once per Long Rest, and recover expended spell slots totaling up to half your Druid level (round up) on a Short Rest."
+        },
+        {
+          "level": 10,
+          "name": "Nature's Ward",
+          "description": "You are immune to the Poisoned condition and have Resistance to a damage type associated with your chosen terrain."
+        },
+        {
+          "level": 14,
+          "name": "Nature's Sanctuary",
+          "description": "As a Magic action, expend a use of Wild Shape to conjure a 15-foot Cube of spectral trees and vines that grants Half Cover and Resistance to your chosen terrain's damage type."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "WIS",
+    "focus": "Druidic Focus",
+    "ritualCasting": true,
+    "cantripsAtLevel1": 2,
+    "preparedSpellsAtLevel1": 4,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+    "preparedSpellsByLevel": [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 21, 22, 23, 24, 25],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [3],
+      "3": [4, 2],
+      "4": [4, 3],
+      "5": [4, 3, 2],
+      "6": [4, 3, 3],
+      "7": [4, 3, 3, 1],
+      "8": [4, 3, 3, 2],
+      "9": [4, 3, 3, 3, 1],
+      "10": [4, 3, 3, 3, 2],
+      "11": [4, 3, 3, 3, 2, 1],
+      "12": [4, 3, 3, 3, 2, 1],
+      "13": [4, 3, 3, 3, 2, 1, 1],
+      "14": [4, 3, 3, 3, 2, 1, 1],
+      "15": [4, 3, 3, 3, 2, 1, 1, 1],
+      "16": [4, 3, 3, 3, 2, 1, 1, 1],
+      "17": [4, 3, 3, 3, 2, 1, 1, 1, 1],
+      "18": [4, 3, 3, 3, 3, 1, 1, 1, 1],
+      "19": [4, 3, 3, 3, 3, 2, 1, 1, 1],
+      "20": [4, 3, 3, 3, 3, 2, 2, 1, 1]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Leather Armor",
+        "Shield",
+        "Sickle",
+        "Druidic Focus (Quarterstaff)",
+        "Explorer's Pack",
+        "Herbalism Kit"
+      ],
+      "gold": 9
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Druid spells using Wisdom, preparing a daily list of spells from the Druid spell list after each Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Druidic",
+      "description": "You know Druidic, the secret language of druids, and always have Speak with Animals prepared."
+    },
+    {
+      "level": 1,
+      "name": "Primal Order",
+      "description": "Choose Magician (one extra Druid cantrip and +WIS mod to Arcana and Nature checks) or Warden (Medium armor training and Martial weapon proficiency)."
+    },
+    {
+      "level": 2,
+      "name": "Wild Shape",
+      "description": "As a Bonus Action, transform into a Beast form you have seen (CR 1/4 at Lv 2, scaling at Lv 4 and 8), gaining Temporary Hit Points equal to your Druid level."
+    },
+    {
+      "level": 2,
+      "name": "Wild Companion",
+      "description": "You can expend a spell slot or a use of Wild Shape to cast Find Familiar without Material components, summoning a Fey spirit."
+    },
+    {
+      "level": 3,
+      "name": "Druid Subclass",
+      "description": "You gain a Druid circle subclass of your choice, granting specialized primal magic."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Wild Resurgence",
+      "description": "Once on each of your turns, if you have no uses of Wild Shape left, you can expend a spell slot to regain one use of Wild Shape, or convert a Wild Shape use into a level 1 spell slot."
+    },
+    {
+      "level": 7,
+      "name": "Elemental Fury",
+      "description": "Choose Potent Spellcasting (+WIS mod to Druid cantrip damage) or Primal Strike (+1d8 Cold, Fire, Lightning, or Thunder weapon/Beast attack damage once per turn)."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 15,
+      "name": "Improved Elemental Fury",
+      "description": "Potent Spellcasting increases Druid cantrip range by 300 feet, or Primal Strike increases to 2d8."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Beast Spells",
+      "description": "While using Wild Shape, you can cast spells in Beast form, except for spells that have a Material component with a cost specified or that consume the component."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Archdruid",
+      "description": "You gain Evergreen Wild Shape (regain one Wild Shape use if you roll Initiative with none), Nature Magician (convert Wild Shape uses into spell slots), and Longevity (age 10x slower)."
+    }
+  ]
+}

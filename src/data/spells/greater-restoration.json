@@ -1,0 +1,15 @@
+{
+  "id": "greater-restoration",
+  "name": "Greater Restoration",
+  "source": "SRD 5.2",
+  "level": 5,
+  "school": "Abjuration",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "diamond dust worth 100+ GP, which the spell consumes" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger"],
+  "description": "You touch a creature and magically remove one of the following: 1 Exhaustion level, the Charmed or Petrified condition, a curse, any reduction to an ability score, or any reduction to Hit Point maximum."
+}

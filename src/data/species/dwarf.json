@@ -1,0 +1,28 @@
+{
+  "id": "dwarf",
+  "name": "Dwarf",
+  "source": "SRD 5.2",
+  "creatureType": "Humanoid",
+  "sizeOptions": ["Medium"],
+  "speed": 30,
+  "darkvision": 120,
+  "description": "Raised beneath the earth and forged in ancient stone, dwarves are renowned for their grit, craftsmanship, and stubborn endurance.",
+  "traits": [
+    {
+      "name": "Darkvision",
+      "description": "You have Darkvision with a range of 120 feet."
+    },
+    {
+      "name": "Dwarven Resilience",
+      "description": "You have Resistance to Poison damage, and you have Advantage on saving throws you make to avoid or end the Poisoned condition."
+    },
+    {
+      "name": "Dwarven Toughness",
+      "description": "Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level."
+    },
+    {
+      "name": "Stonecunning",
+      "description": "As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes while touching a stone surface, usable Proficiency Bonus times per Long Rest."
+    }
+  ]
+}

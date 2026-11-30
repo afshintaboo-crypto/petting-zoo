@@ -1,0 +1,186 @@
+{
+  "id": "barbarian",
+  "name": "Barbarian",
+  "source": "SRD 5.2",
+  "description": "A fierce warrior of primal rage who channels untamed fury into devastating melee strikes and supernatural resilience.",
+  "hitDie": 12,
+  "primaryAbilities": ["STR"],
+  "savingThrowProficiencies": ["STR", "CON"],
+  "armorTraining": ["Light", "Medium", "Shields"],
+  "weaponProficiencies": ["Simple", "Martial"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Animal Handling",
+      "Athletics",
+      "Intimidation",
+      "Nature",
+      "Perception",
+      "Survival"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "berserker",
+      "name": "Path of the Berserker",
+      "description": "Channels untamed fury into relentless, devastating blows that strike fear into enemies.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Frenzy",
+          "description": "If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack equal to a number of d6s equal to your Rage Damage bonus."
+        },
+        {
+          "level": 6,
+          "name": "Mindless Rage",
+          "description": "You have Immunity to the Charmed and Frightened conditions while your Rage is active. If you're Charmed or Frightened when you enter Rage, the condition ends on you."
+        },
+        {
+          "level": 10,
+          "name": "Retaliation",
+          "description": "When you take damage from a creature within 5 feet of you, you can take a Reaction to make one melee attack against that creature with a weapon or Unarmed Strike."
+        },
+        {
+          "level": 14,
+          "name": "Intimidating Presence",
+          "description": "As a Bonus Action, you can strike terror into creatures of your choice in a 30-foot Emanation (WIS save DC 8 + STR mod + PB or Frightened for 1 minute), usable once per Long Rest or by expending a Rage."
+        }
+      ]
+    }
+  ],
+  "spellcasting": null,
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Greataxe",
+        "Handaxes (4)",
+        "Explorer's Pack"
+      ],
+      "gold": 15
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 75
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Rage",
+      "description": "As a Bonus Action, enter a Rage for Resistance to Bludgeoning, Piercing, and Slashing damage, bonus Rage Damage on Strength attacks, and Advantage on Strength checks and saves."
+    },
+    {
+      "level": 1,
+      "name": "Unarmored Defense",
+      "description": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit."
+    },
+    {
+      "level": 1,
+      "name": "Weapon Mastery",
+      "description": "Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice."
+    },
+    {
+      "level": 2,
+      "name": "Danger Sense",
+      "description": "You have Advantage on Dexterity saving throws unless you have the Incapacitated condition."
+    },
+    {
+      "level": 2,
+      "name": "Reckless Attack",
+      "description": "When you make your first attack roll on your turn, you can gain Advantage on Strength-based attack rolls until the start of your next turn, but attack rolls against you have Advantage during that time."
+    },
+    {
+      "level": 3,
+      "name": "Barbarian Subclass",
+      "description": "You gain a Barbarian subclass of your choice, representing the path your primal fury takes."
+    },
+    {
+      "level": 3,
+      "name": "Primal Knowledge",
+      "description": "You gain proficiency in another skill from the Barbarian list, and while your Rage is active you can make Acrobatics, Intimidation, Perception, Stealth, or Survival checks using Strength."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Extra Attack",
+      "description": "You can attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 5,
+      "name": "Fast Movement",
+      "description": "Your Speed increases by 10 feet while you aren't wearing Heavy armor."
+    },
+    {
+      "level": 7,
+      "name": "Feral Instinct",
+      "description": "Your instincts are so honed that you have Advantage on Initiative rolls."
+    },
+    {
+      "level": 7,
+      "name": "Instinctive Pounce",
+      "description": "As part of the Bonus Action you take to enter your Rage, you can move up to half your Speed."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Brutal Strike",
+      "description": "If you use Reckless Attack, you can forgo Advantage on one Strength-based attack to deal an extra 1d10 damage on a hit and apply a Brutal Strike effect."
+    },
+    {
+      "level": 11,
+      "name": "Relentless Rage",
+      "description": "If you drop to 0 Hit Points while your Rage is active and don't die outright, you can make a DC 10 Constitution saving throw to instead have Hit Points equal to twice your Barbarian level."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 13,
+      "name": "Improved Brutal Strike",
+      "description": "You add two new Brutal Strike options: Staggering Blow and Sundering Blow."
+    },
+    {
+      "level": 15,
+      "name": "Persistent Rage",
+      "description": "Once per Long Rest when you roll Initiative, you can regain all expended uses of Rage. Additionally, your Rage lasts for 10 minutes without needing extension."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 17,
+      "name": "Improved Brutal Strike",
+      "description": "Your Brutal Strike extra damage increases to 2d10, and you can apply two Brutal Strike effects on a hit."
+    },
+    {
+      "level": 18,
+      "name": "Indomitable Might",
+      "description": "If your total for a Strength check or Strength saving throw is less than your Strength score, you can use that score in place of the total."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Primal Champion",
+      "description": "Your Strength and Constitution scores increase by 4, to a maximum of 25."
+    }
+  ]
+}

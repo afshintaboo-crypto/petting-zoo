@@ -1,0 +1,16 @@
+{
+  "id": "hunters-mark",
+  "name": "Hunter's Mark",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Divination",
+  "castingTime": "Bonus Action",
+  "range": "90 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Ranger"],
+  "description": "You magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra 1d6 Force damage to the target whenever you hit it with a weapon attack, and you have Advantage on Perception and Survival checks to find it.",
+  "higherLevel": "The duration increases when cast with a level 3–4 (8 hours) or level 5+ (24 hours) spell slot."
+}

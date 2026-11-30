@@ -1,0 +1,16 @@
+{
+  "id": "animate-objects",
+  "name": "Animate Objects",
+  "source": "SRD 5.2",
+  "level": 5,
+  "school": "Transmutation",
+  "castingTime": "Action",
+  "range": "120 feet",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Wizard"],
+  "description": "Objects animate at your command. Choose a number of nonmagical objects within range that aren't being worn or carried (up to your spellcasting ability modifier, min 1); each animates as a Construct under your control and can attack using your Bonus Action.",
+  "higherLevel": "The maximum number of animated objects and their slam damage increase for each spell slot level above 5."
+}

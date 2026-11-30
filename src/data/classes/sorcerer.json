@@ -1,0 +1,173 @@
+{
+  "id": "sorcerer",
+  "name": "Sorcerer",
+  "source": "SRD 5.2",
+  "description": "An innate spellcaster whose bloodline or exposure to cosmic magic fuels raw arcane power shaped through Metamagic.",
+  "hitDie": 6,
+  "primaryAbilities": ["CHA"],
+  "savingThrowProficiencies": ["CON", "CHA"],
+  "armorTraining": [],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcana",
+      "Deception",
+      "Insight",
+      "Intimidation",
+      "Persuasion",
+      "Religion"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "draconic",
+      "name": "Draconic Sorcery",
+      "description": "Channels the innate magic of dragons for natural scales, elemental affinity, and draconic wings.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Draconic Resilience",
+          "description": "Your Hit Point maximum increases by 3 (and by 1 whenever you gain another Sorcerer level), and while unarmored your base AC equals 10 + DEX mod + CHA mod."
+        },
+        {
+          "level": 3,
+          "name": "Draconic Spells",
+          "description": "You always have draconic spells prepared: Alter Self, Chromatic Orb, Command, Dragon's Breath (Lv 3), Fear, Fly (Lv 5), Arcane Eye, Charm Monster (Lv 7), Legend Lore, Summon Dragon (Lv 9)."
+        },
+        {
+          "level": 6,
+          "name": "Elemental Affinity",
+          "description": "Choose Acid, Cold, Fire, Lightning, or Poison. You gain Resistance to that damage type and can add your CHA modifier to one damage roll of spells dealing that type."
+        },
+        {
+          "level": 14,
+          "name": "Dragon Wings",
+          "description": "As a Bonus Action, sprout draconic wings for 1 hour, gaining a Fly Speed equal to your Speed (usable once per Long Rest or by spending 3 Sorcery Points)."
+        },
+        {
+          "level": 18,
+          "name": "Dragon Companion",
+          "description": "You can cast Summon Dragon without Material components, and you can cast it once per Long Rest without expending a spell slot."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "CHA",
+    "focus": "Arcane Focus",
+    "ritualCasting": false,
+    "cantripsAtLevel1": 4,
+    "preparedSpellsAtLevel1": 2,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6],
+    "preparedSpellsByLevel": [2, 4, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 20, 20, 21, 22, 22],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [3],
+      "3": [4, 2],
+      "4": [4, 3],
+      "5": [4, 3, 2],
+      "6": [4, 3, 3],
+      "7": [4, 3, 3, 1],
+      "8": [4, 3, 3, 2],
+      "9": [4, 3, 3, 3, 1],
+      "10": [4, 3, 3, 3, 2],
+      "11": [4, 3, 3, 3, 2, 1],
+      "12": [4, 3, 3, 3, 2, 1],
+      "13": [4, 3, 3, 3, 2, 1, 1],
+      "14": [4, 3, 3, 3, 2, 1, 1],
+      "15": [4, 3, 3, 3, 2, 1, 1, 1],
+      "16": [4, 3, 3, 3, 2, 1, 1, 1],
+      "17": [4, 3, 3, 3, 2, 1, 1, 1, 1],
+      "18": [4, 3, 3, 3, 3, 1, 1, 1, 1],
+      "19": [4, 3, 3, 3, 3, 2, 1, 1, 1],
+      "20": [4, 3, 3, 3, 3, 2, 2, 1, 1]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Spear",
+        "Daggers (2)",
+        "Arcane Focus (Crystal)",
+        "Dungeoneer's Pack"
+      ],
+      "gold": 28
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Innate Sorcery",
+      "description": "As a Bonus Action, unleash your innate magic for 1 minute (twice per Long Rest): your Sorcerer spell save DC increases by 1 and you have Advantage on Sorcerer spell attack rolls."
+    },
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Sorcerer spells using Charisma, preparing a daily list of spells from the Sorcerer spell list."
+    },
+    {
+      "level": 2,
+      "name": "Font of Magic",
+      "description": "You gain Sorcery Points equal to your Sorcerer level, which you can convert into spell slots or fuel Metamagic."
+    },
+    {
+      "level": 2,
+      "name": "Metamagic",
+      "description": "You gain two Metamagic options (additional options at levels 10 and 17) to twist your spells with effects like Quickened, Twinned, or Subtle Spell."
+    },
+    {
+      "level": 3,
+      "name": "Sorcerer Subclass",
+      "description": "You gain a Sorcerer origin subclass of your choice, reflecting the source of your innate arcane power."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Sorcerous Restoration",
+      "description": "When you finish a Short Rest, you can regain expended Sorcery Points up to half your Sorcerer level (round down) once per Long Rest."
+    },
+    {
+      "level": 7,
+      "name": "Sorcery Incarnate",
+      "description": "If you have no uses of Innate Sorcery left, you can spend 2 Sorcery Points to activate it, and while active you can use up to two Metamagic options on each spell."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Arcane Apotheosis",
+      "description": "While your Innate Sorcery feature is active, you can use one Metamagic option on each of your turns without spending Sorcery Points on it."
+    }
+  ]
+}

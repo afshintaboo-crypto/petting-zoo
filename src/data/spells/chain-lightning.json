@@ -1,0 +1,16 @@
+{
+  "id": "chain-lightning",
+  "name": "Chain Lightning",
+  "source": "SRD 5.2",
+  "level": 6,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "150 feet",
+  "components": { "verbal": true, "somatic": true, "material": "three silver pins" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Wizard"],
+  "description": "You create a bolt of lightning that arcs toward a target of your choice that you can see within range. Three bolts then leap from that target to as many as three other targets within 30 feet of it. Each target makes a Dexterity saving throw, taking 10d8 Lightning damage on a failed save or half as much on a success.",
+  "higherLevel": "One additional bolt leaps from the first target to another target for each spell slot level above 6."
+}

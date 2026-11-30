@@ -1,0 +1,210 @@
+{
+  "id": "paladin",
+  "name": "Paladin",
+  "source": "SRD 5.2",
+  "description": "A sworn champion of sacred oaths who combines heavy martial prowess with radiant smites and protective divine auras.",
+  "hitDie": 10,
+  "primaryAbilities": ["STR", "CHA"],
+  "savingThrowProficiencies": ["WIS", "CHA"],
+  "armorTraining": ["Light", "Medium", "Heavy", "Shields"],
+  "weaponProficiencies": ["Simple", "Martial"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Athletics",
+      "Insight",
+      "Intimidation",
+      "Medicine",
+      "Persuasion",
+      "Religion"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "devotion",
+      "name": "Oath of Devotion",
+      "description": "Upholds justice, honesty, and courage, imbuing weapons with sacred radiance and shielding allies from charm.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Oath of Devotion Spells",
+          "description": "You always have oath spells prepared: Protection from Evil and Good, Shield of Faith (Lv 3), Aid, Zone of Truth (Lv 5), Beacon of Hope, Dispel Magic (Lv 9), Freedom of Movement, Guardian of Faith (Lv 13), Commune, Flame Strike (Lv 17)."
+        },
+        {
+          "level": 3,
+          "name": "Sacred Weapon",
+          "description": "As part of the Attack action, expend Channel Divinity to imbue one melee weapon for 10 minutes: add your Charisma modifier to attack rolls, deal Radiant or normal damage, and shed Bright Light."
+        },
+        {
+          "level": 7,
+          "name": "Aura of Devotion",
+          "description": "You and your allies within your Aura of Protection have Immunity to the Charmed condition."
+        },
+        {
+          "level": 15,
+          "name": "Smite of Protection",
+          "description": "Your Divine Smite radiates protective energy: whenever you cast Divine Smite, you and allies within your Aura of Protection gain Half Cover until the start of your next turn."
+        },
+        {
+          "level": 20,
+          "name": "Holy Nimbus",
+          "description": "As a Bonus Action, emit a 30-foot-radius aura of sunlight for 10 minutes once per Long Rest, granting Advantage on saves against Fiends/Undead and dealing Radiant damage to enemies."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "CHA",
+    "focus": "Holy Symbol",
+    "ritualCasting": false,
+    "cantripsAtLevel1": 0,
+    "preparedSpellsAtLevel1": 2,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "preparedSpellsByLevel": [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [2],
+      "3": [3],
+      "4": [3],
+      "5": [4, 2],
+      "6": [4, 2],
+      "7": [4, 3],
+      "8": [4, 3],
+      "9": [4, 3, 2],
+      "10": [4, 3, 2],
+      "11": [4, 3, 3],
+      "12": [4, 3, 3],
+      "13": [4, 3, 3, 1],
+      "14": [4, 3, 3, 1],
+      "15": [4, 3, 3, 2],
+      "16": [4, 3, 3, 2],
+      "17": [4, 3, 3, 3, 1],
+      "18": [4, 3, 3, 3, 1],
+      "19": [4, 3, 3, 3, 2],
+      "20": [4, 3, 3, 3, 2]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Chain Mail",
+        "Shield",
+        "Longsword",
+        "Javelins (6)",
+        "Holy Symbol",
+        "Priest's Pack"
+      ],
+      "gold": 9
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 150
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Lay on Hands",
+      "description": "You have a pool of healing power equal to 5 times your Paladin level, usable as a Bonus Action to restore Hit Points or remove Poisoned."
+    },
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Paladin spells using Charisma, preparing a daily list of spells after each Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Weapon Mastery",
+      "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency."
+    },
+    {
+      "level": 2,
+      "name": "Fighting Style",
+      "description": "You gain a Fighting Style feat of your choice, or Blessed Warrior (two Cleric cantrips)."
+    },
+    {
+      "level": 2,
+      "name": "Paladin's Smite",
+      "description": "You always have Divine Smite prepared, and you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 3,
+      "name": "Channel Divinity",
+      "description": "You can channel divine energy for Divine Sense or subclass Channel Divinity effects, usable twice per Rest (three times at level 11)."
+    },
+    {
+      "level": 3,
+      "name": "Paladin Subclass",
+      "description": "You gain a Paladin oath subclass of your choice, granting oath spells and sacred features."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Extra Attack",
+      "description": "You can attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 5,
+      "name": "Faithful Steed",
+      "description": "You always have Find Steed prepared, and you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 6,
+      "name": "Aura of Protection",
+      "description": "You and allies within 10 feet (30 feet at level 18) add your Charisma modifier (minimum +1) to all saving throws while you aren't Incapacitated."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Abjure Foes",
+      "description": "As a Magic action, expend Channel Divinity to target creatures up to your CHA mod within 60 feet (WIS save or Frightened for 1 minute)."
+    },
+    {
+      "level": 10,
+      "name": "Aura of Courage",
+      "description": "You and allies within your Aura of Protection have Immunity to the Frightened condition."
+    },
+    {
+      "level": 11,
+      "name": "Radiant Strikes",
+      "description": "Your strikes with Melee weapons or Unarmed Strikes deal an extra 1d8 Radiant damage on a hit."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 14,
+      "name": "Restoring Touch",
+      "description": "When you use Lay on Hands on a creature, you can also expend 5 HP from your pool to remove Blinded, Charmed, Deafened, Frightened, Paralyzed, or Stunned."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Aura Expansion",
+      "description": "Your Aura of Protection now extends in a 30-foot Emanation."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    }
+  ]
+}

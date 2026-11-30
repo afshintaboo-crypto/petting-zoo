@@ -1,0 +1,15 @@
+{
+  "id": "wall-of-force",
+  "name": "Wall of Force",
+  "source": "SRD 5.2",
+  "level": 5,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "120 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a shard of glass" },
+  "duration": "Concentration, up to 10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Wizard"],
+  "description": "An invisible wall of force springs into existence at a point you choose within range (a flat surface of ten 10-foot-square panels, a 10-foot-radius Sphere, or a Hemisphere). Nothing can physically pass through the wall, and it is immune to all damage and can't be dispelled by Dispel Magic (though Disintegrate destroys it)."
+}

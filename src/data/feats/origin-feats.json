@@ -1,0 +1,90 @@
+[
+  {
+    "id": "alert",
+    "name": "Alert",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You gain Initiative Proficiency (add your Proficiency Bonus to Initiative rolls) and Initiative Swapping (immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat)."
+  },
+  {
+    "id": "crafter",
+    "name": "Crafter",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You gain proficiency with three different Artisan's Tools, receive a 20 percent discount on nonmagical items, and can craft basic gear during a Long Rest."
+  },
+  {
+    "id": "healer",
+    "name": "Healer",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "When you use a Healer's Kit to stabilize a creature, it also regains 1 Hit Point. Additionally, you can expend one use of a Healer's Kit as a Utilize action to let a creature spend one of its Hit Point Dice and reroll any 1s on the healing roll."
+  },
+  {
+    "id": "lucky",
+    "name": "Lucky",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You have Luck Points equal to your Proficiency Bonus. You can spend 1 Luck Point to give yourself Advantage on a D20 Test or to impose Disadvantage on an attack roll made against you."
+  },
+  {
+    "id": "magic-initiate-cleric",
+    "name": "Magic Initiate (Cleric)",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You learn two cantrips of your choice from the Cleric spell list and one level 1 Cleric spell, which you always have prepared and can cast once per Long Rest without a spell slot (or using any spell slots you have)."
+  },
+  {
+    "id": "magic-initiate-druid",
+    "name": "Magic Initiate (Druid)",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You learn two cantrips of your choice from the Druid spell list and one level 1 Druid spell, which you always have prepared and can cast once per Long Rest without a spell slot (or using any spell slots you have)."
+  },
+  {
+    "id": "magic-initiate-wizard",
+    "name": "Magic Initiate (Wizard)",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You learn two cantrips of your choice from the Wizard spell list and one level 1 Wizard spell, which you always have prepared and can cast once per Long Rest without a spell slot (or using any spell slots you have)."
+  },
+  {
+    "id": "musician",
+    "name": "Musician",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You gain proficiency with three Musical Instruments of your choice, and after finishing a Short or Long Rest you can grant Heroic Inspiration to allies equal to your Proficiency Bonus."
+  },
+  {
+    "id": "savage-attacker",
+    "name": "Savage Attacker",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target."
+  },
+  {
+    "id": "skilled",
+    "name": "Skilled",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "You gain proficiency in any combination of three skills or tools of your choice."
+  },
+  {
+    "id": "tough",
+    "name": "Tough",
+    "source": "SRD 5.2",
+    "category": "Origin",
+    "prerequisite": null,
+    "description": "Your Hit Point maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your Hit Point maximum increases by an additional 2 Hit Points."
+  }
+]

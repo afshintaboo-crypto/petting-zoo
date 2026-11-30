@@ -1,0 +1,15 @@
+{
+  "id": "web",
+  "name": "Web",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a bit of spiderweb" },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Sorcerer", "Wizard"],
+  "description": "You conjure a mass of sticky webbing at a point within range, filling a 20-foot Cube with Difficult Terrain and Lightly Obscuring it. Each creature that starts its turn in the webs or enters them must succeed on a Dexterity saving throw or have the Restrained condition."
+}

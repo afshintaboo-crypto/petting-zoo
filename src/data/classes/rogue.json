@@ -1,0 +1,200 @@
+{
+  "id": "rogue",
+  "name": "Rogue",
+  "source": "SRD 5.2",
+  "description": "A cunning specialist in stealth, precision strikes, and resourceful trickery who turns every opening into a decisive advantage.",
+  "hitDie": 8,
+  "primaryAbilities": ["DEX"],
+  "savingThrowProficiencies": ["DEX", "INT"],
+  "armorTraining": ["Light"],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 4,
+    "options": [
+      "Acrobatics",
+      "Athletics",
+      "Deception",
+      "Insight",
+      "Intimidation",
+      "Investigation",
+      "Perception",
+      "Persuasion",
+      "Sleight of Hand",
+      "Stealth"
+    ]
+  },
+  "asiLevels": [4, 8, 10, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "thief",
+      "name": "Thief",
+      "description": "Hones agility, sleight of hand, and quick reflexes to use magic items, scale walls, and act twice in the opening moments of combat.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Fast Hands",
+          "description": "As a Bonus Action, you can make a Dexterity (Sleight of Hand) check to pick a lock or disarm a trap with Thieves' Tools, or take the Utilize action or Magic action to use a magic item."
+        },
+        {
+          "level": 3,
+          "name": "Second-Story Work",
+          "description": "You gain a Climb Speed equal to your Speed, and you can determine your jump distance using Dexterity rather than Strength."
+        },
+        {
+          "level": 9,
+          "name": "Supreme Sneak",
+          "description": "You gain the Stealth Attack Cunning Strike option (cost 1d6): if you have the Invisible condition from Hide, this attack doesn't end the condition if you end your turn behind Three-Quarters or Total Cover."
+        },
+        {
+          "level": 13,
+          "name": "Use Magic Device",
+          "description": "You can attune to up to four magic items simultaneously, roll 1d6 when expending charges (on a 6, no charge is expended), and use any Spell Scroll."
+        },
+        {
+          "level": 17,
+          "name": "Thief's Reflexes",
+          "description": "You can take two turns during the first round of any combat: one at your normal Initiative and one at your Initiative minus 10."
+        }
+      ]
+    }
+  ],
+  "spellcasting": null,
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Leather Armor",
+        "Daggers (2)",
+        "Shortsword",
+        "Shortbow",
+        "Arrows (20)",
+        "Quiver",
+        "Thieves' Tools",
+        "Burglar's Pack"
+      ],
+      "gold": 8
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 100
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Expertise",
+      "description": "You gain Expertise in two of your skill proficiencies of your choice."
+    },
+    {
+      "level": 1,
+      "name": "Sneak Attack",
+      "description": "Once per turn, deal extra 1d6 damage (scaling up to 10d6 at level 19) with a Finesse or Ranged weapon when you have Advantage or an ally is within 5 feet of the target."
+    },
+    {
+      "level": 1,
+      "name": "Thieves' Cant",
+      "description": "You know Thieves' Cant and one other language of your choice."
+    },
+    {
+      "level": 1,
+      "name": "Weapon Mastery",
+      "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency."
+    },
+    {
+      "level": 2,
+      "name": "Cunning Action",
+      "description": "On your turn, you can take a Bonus Action to take the Dash, Disengage, or Hide action."
+    },
+    {
+      "level": 3,
+      "name": "Rogue Subclass",
+      "description": "You gain a Rogue subclass of your choice, representing your specialized roguish talents."
+    },
+    {
+      "level": 3,
+      "name": "Steady Aim",
+      "description": "As a Bonus Action, give yourself Advantage on your next attack roll on the current turn if you haven't moved during this turn (reducing your Speed to 0)."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Cunning Strike",
+      "description": "When you deal Sneak Attack damage, you can forgo 1d6 of that damage to add a Cunning Strike effect (Poison, Trip, or Withdraw)."
+    },
+    {
+      "level": 5,
+      "name": "Uncanny Dodge",
+      "description": "When an attacker that you can see hits you with an attack roll, you can use your Reaction to halve the attack's damage against you."
+    },
+    {
+      "level": 6,
+      "name": "Expertise",
+      "description": "You gain Expertise in two more of your skill proficiencies of your choice."
+    },
+    {
+      "level": 7,
+      "name": "Evasion",
+      "description": "When subjected to an effect that allows a Dexterity saving throw for half damage, you take no damage on a success and only half damage on a failure."
+    },
+    {
+      "level": 7,
+      "name": "Reliable Talent",
+      "description": "Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 10,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 11,
+      "name": "Improved Cunning Strike",
+      "description": "You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 14,
+      "name": "Devious Strikes",
+      "description": "You add Daze, Knock Out, and Obscure to your Cunning Strike options."
+    },
+    {
+      "level": 15,
+      "name": "Slippery Mind",
+      "description": "You gain proficiency in Wisdom and Charisma saving throws."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Elusive",
+      "description": "No attack roll can have Advantage against you while you aren't Incapacitated."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Stroke of Luck",
+      "description": "If you fail a D20 Test, you can turn the roll into a 20 once per Short or Long Rest."
+    }
+  ]
+}

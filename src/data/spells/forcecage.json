@@ -1,0 +1,15 @@
+{
+  "id": "forcecage",
+  "name": "Forcecage",
+  "source": "SRD 5.2",
+  "level": 7,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "100 feet",
+  "components": { "verbal": true, "somatic": true, "material": "ruby dust worth 1,500+ GP, which the spell consumes" },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Warlock", "Wizard"],
+  "description": "An immobile, invisible, cube-shaped prison composed of magical force springs into existence around an area you choose within range (a cage up to 20 feet on a side or a solid box up to 10 feet on a side). Creatures inside can't leave by nonmagical means and must succeed on a Charisma saving throw to teleport out."
+}

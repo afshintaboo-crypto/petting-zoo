@@ -1,0 +1,16 @@
+{
+  "id": "invisibility",
+  "name": "Invisibility",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Illusion",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "an eyelash in gum arabic" },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "A creature you touch has the Invisible condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.",
+  "higherLevel": "You can target one additional creature for each spell slot level above 2."
+}

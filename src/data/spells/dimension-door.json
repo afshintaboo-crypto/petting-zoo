@@ -1,0 +1,15 @@
+{
+  "id": "dimension-door",
+  "name": "Dimension Door",
+  "source": "SRD 5.2",
+  "level": 4,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "500 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "You teleport to a location within range. You arrive at exactly the spot desired. You can bring along one willing creature of your size or smaller who is carrying gear up to its carrying capacity and is within 5 feet of you."
+}

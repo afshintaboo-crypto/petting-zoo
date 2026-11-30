@@ -1,0 +1,15 @@
+{
+  "id": "counterspell",
+  "name": "Counterspell",
+  "source": "SRD 5.2",
+  "level": 3,
+  "school": "Abjuration",
+  "castingTime": "Reaction",
+  "range": "60 feet",
+  "components": { "verbal": false, "somatic": true, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Warlock", "Wizard"],
+  "description": "You attempt to interrupt a creature in the process of casting a spell. The creature must make a Constitution saving throw; on a failed save, the spell dissipates with no effect."
+}

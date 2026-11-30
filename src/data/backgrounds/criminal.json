@@ -1,0 +1,45 @@
+{
+  "id": "criminal",
+  "name": "Criminal",
+  "source": "SRD 5.2",
+  "description": "You eked out a living in dark alleyways, cutting purses or burgling shops, and learned to stay one step ahead of danger.",
+  "abilityScoreBoost": {
+    "choices": ["DEX", "CON", "INT"],
+    "options": [
+      {
+        "label": "+2 to one and +1 to another",
+        "distribution": [2, 1]
+      },
+      {
+        "label": "+1 to all three",
+        "distribution": [1, 1, 1]
+      }
+    ]
+  },
+  "originFeat": {
+    "id": "alert",
+    "name": "Alert",
+    "category": "Origin",
+    "description": "You gain Initiative Proficiency (add your Proficiency Bonus to Initiative rolls) and Initiative Swapping (immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat)."
+  },
+  "skillProficiencies": ["Sleight of Hand", "Stealth"],
+  "toolProficiency": "Thieves' Tools",
+  "equipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Daggers (2)",
+        "Thieves' Tools",
+        "Crowbar",
+        "Pouches (2)",
+        "Traveler's Clothes"
+      ],
+      "gold": 16
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ]
+}

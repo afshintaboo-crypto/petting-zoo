@@ -1,0 +1,15 @@
+{
+  "id": "foresight",
+  "name": "Foresight",
+  "source": "SRD 5.2",
+  "level": 9,
+  "school": "Divination",
+  "castingTime": "1 minute",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "a hummingbird feather" },
+  "duration": "8 hours",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Druid", "Warlock", "Wizard"],
+  "description": "You touch a willing creature and bestow a limited ability to see into the immediate future. For the duration, the target has Advantage on D20 Tests, and other creatures have Disadvantage on attack rolls against it."
+}

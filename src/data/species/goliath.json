@@ -1,0 +1,24 @@
+{
+  "id": "goliath",
+  "name": "Goliath",
+  "source": "SRD 5.2",
+  "creatureType": "Humanoid",
+  "sizeOptions": ["Medium"],
+  "speed": 35,
+  "darkvision": 0,
+  "description": "Distant descendants of giants, goliaths tower over most humanoids and channel elemental might through their ancestral heritage.",
+  "traits": [
+    {
+      "name": "Giant Ancestry",
+      "description": "You have a supernatural boon from your giant ancestry (Cloud's Jaunt, Fire's Burn, Frost's Chill, Hill's Tumble, Stone's Endurance, or Storm's Thunder), usable Proficiency Bonus times per Long Rest."
+    },
+    {
+      "name": "Large Form",
+      "description": "Starting at character level 5, you can change your size to Large as a Bonus Action for 10 minutes once per Long Rest, gaining Advantage on Strength checks and +10 feet Speed."
+    },
+    {
+      "name": "Powerful Build",
+      "description": "You have Advantage on any saving throw you make to end the Grappled condition, and you count as one size larger when determining your carrying capacity."
+    }
+  ]
+}

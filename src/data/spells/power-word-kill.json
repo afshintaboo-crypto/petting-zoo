@@ -1,0 +1,15 @@
+{
+  "id": "power-word-kill",
+  "name": "Power Word Kill",
+  "source": "SRD 5.2",
+  "level": 9,
+  "school": "Enchantment",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "You compel one creature you can see within range to die. If the target has 100 Hit Points or fewer, it dies; otherwise, it takes 12d12 Psychic damage."
+}

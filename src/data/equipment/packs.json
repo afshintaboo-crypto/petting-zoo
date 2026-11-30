@@ -1,0 +1,143 @@
+[
+  {
+    "id": "burglars-pack",
+    "name": "Burglar's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Infiltration, lockpicking, and urban stealth gear.",
+    "contents": [
+      "Backpack",
+      "Ball Bearings (1,000)",
+      "Bell",
+      "Candles (10)",
+      "Crowbar",
+      "Hooded Lantern",
+      "Oil (7 flasks)",
+      "Rations (5 days)",
+      "Rope (50 ft.)",
+      "Tinderbox",
+      "Waterskin"
+    ],
+    "weight": 42,
+    "costGp": 16
+  },
+  {
+    "id": "diplomats-pack",
+    "name": "Diplomat's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Fine attire and correspondence supplies for envoys and nobles.",
+    "contents": [
+      "Chest",
+      "Fine Clothes",
+      "Ink (1 oz bottle)",
+      "Ink Pen",
+      "Lamp",
+      "Map or Scroll Cases (2)",
+      "Oil (4 flasks)",
+      "Paper (5 sheets)",
+      "Parchment (5 sheets)",
+      "Perfume",
+      "Tinderbox"
+    ],
+    "weight": 39,
+    "costGp": 39
+  },
+  {
+    "id": "dungeoneers-pack",
+    "name": "Dungeoneer's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Essential delving kit for underground exploration.",
+    "contents": [
+      "Backpack",
+      "Caltrops (20)",
+      "Crowbar",
+      "Oil (2 flasks)",
+      "Rations (10 days)",
+      "Rope (50 ft.)",
+      "Tinderbox",
+      "Torches (10)",
+      "Waterskin"
+    ],
+    "weight": 55,
+    "costGp": 12
+  },
+  {
+    "id": "entertainers-pack",
+    "name": "Entertainer's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Costumes, lighting, and travel supplies for performers.",
+    "contents": [
+      "Backpack",
+      "Bedroll",
+      "Bell",
+      "Bullseye Lantern",
+      "Costumes (3)",
+      "Mirror",
+      "Oil (8 flasks)",
+      "Rations (9 days)",
+      "Tinderbox",
+      "Waterskin"
+    ],
+    "weight": 58,
+    "costGp": 40
+  },
+  {
+    "id": "explorers-pack",
+    "name": "Explorer's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Durable overland travel and camping gear.",
+    "contents": [
+      "Backpack",
+      "Bedroll",
+      "Oil (2 flasks)",
+      "Rations (10 days)",
+      "Rope (50 ft.)",
+      "Tinderbox",
+      "Torches (10)",
+      "Waterskin"
+    ],
+    "weight": 55,
+    "costGp": 10
+  },
+  {
+    "id": "priests-pack",
+    "name": "Priest's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Sacred travel supplies, robes, and ceremonial items.",
+    "contents": [
+      "Backpack",
+      "Blanket",
+      "Holy Water (1 flask)",
+      "Lamp",
+      "Rations (7 days)",
+      "Robe",
+      "Tinderbox"
+    ],
+    "weight": 29,
+    "costGp": 33
+  },
+  {
+    "id": "scholars-pack",
+    "name": "Scholar's Pack",
+    "source": "SRD 5.2",
+    "category": "pack",
+    "description": "Research and writing supplies for arcane or academic study.",
+    "contents": [
+      "Backpack",
+      "Book",
+      "Ink (1 oz bottle)",
+      "Ink Pen",
+      "Lamp",
+      "Oil (10 flasks)",
+      "Parchment (10 sheets)",
+      "Tinderbox"
+    ],
+    "weight": 22,
+    "costGp": 40
+  }
+]

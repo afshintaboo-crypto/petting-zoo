@@ -1,0 +1,15 @@
+{
+  "id": "fire-shield",
+  "name": "Fire Shield",
+  "source": "SRD 5.2",
+  "level": 4,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": true, "material": "a bit of phosphorus or a firefly" },
+  "duration": "10 minutes",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Druid", "Sorcerer", "Wizard"],
+  "description": "Thin and wispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet. Choose a warm shield (Resistance to Cold damage) or a chill shield (Resistance to Fire damage); melee attackers within 5 feet take 2d8 Fire or Cold damage when they hit you."
+}

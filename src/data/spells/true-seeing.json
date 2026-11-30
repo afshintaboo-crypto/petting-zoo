@@ -1,0 +1,15 @@
+{
+  "id": "true-seeing",
+  "name": "True Seeing",
+  "source": "SRD 5.2",
+  "level": 6,
+  "school": "Divination",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "mushroom powder worth 25+ GP, which the spell consumes" },
+  "duration": "1 hour",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Cleric", "Sorcerer", "Warlock", "Wizard"],
+  "description": "For the duration, the willing creature you touch has Truesight with a range of 120 feet."
+}

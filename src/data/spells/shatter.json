@@ -1,0 +1,16 @@
+{
+  "id": "shatter",
+  "name": "Shatter",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a chip of mica" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Wizard"],
+  "description": "A loud noise erupts from a point within range. Each creature in a 10-foot-radius Sphere centered on that point makes a Constitution saving throw, taking 3d8 Thunder damage on a failed save or half as much on a success (Constructs have Disadvantage).",
+  "higherLevel": "The damage increases by 1d8 for each spell slot level above 2."
+}

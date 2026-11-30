@@ -1,0 +1,45 @@
+{
+  "id": "sage",
+  "name": "Sage",
+  "source": "SRD 5.2",
+  "description": "You spent your formative years traveling between manors and monasteries, studying ancient manuscripts and arcane lore.",
+  "abilityScoreBoost": {
+    "choices": ["CON", "INT", "WIS"],
+    "options": [
+      {
+        "label": "+2 to one and +1 to another",
+        "distribution": [2, 1]
+      },
+      {
+        "label": "+1 to all three",
+        "distribution": [1, 1, 1]
+      }
+    ]
+  },
+  "originFeat": {
+    "id": "magic-initiate-wizard",
+    "name": "Magic Initiate (Wizard)",
+    "category": "Origin",
+    "description": "You learn two cantrips of your choice from the Wizard spell list and one level 1 Wizard spell, which you always have prepared and can cast once per Long Rest without a spell slot (or using any spell slots you have)."
+  },
+  "skillProficiencies": ["Arcana", "History"],
+  "toolProficiency": "Calligrapher's Supplies",
+  "equipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Quarterstaff",
+        "Calligrapher's Supplies",
+        "Book (history)",
+        "Parchment (8 sheets)",
+        "Robe"
+      ],
+      "gold": 8
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ]
+}

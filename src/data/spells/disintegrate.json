@@ -1,0 +1,16 @@
+{
+  "id": "disintegrate",
+  "name": "Disintegrate",
+  "source": "SRD 5.2",
+  "level": 6,
+  "school": "Transmutation",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a lodestone and a pinch of dust" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Wizard"],
+  "description": "A thin green ray springs from your pointing finger to a target within range. The target makes a Dexterity saving throw, taking 10d6 + 40 Force damage on a failed save.",
+  "higherLevel": "The damage increases by 3d6 for each spell slot level above 6."
+}

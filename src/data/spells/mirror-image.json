@@ -1,0 +1,15 @@
+{
+  "id": "mirror-image",
+  "name": "Mirror Image",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Illusion",
+  "castingTime": "Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "1 minute",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "Three illusory duplicates of yourself appear in your space. Each time a creature hits you with an attack roll during the spell's duration, roll a d6 for each remaining duplicate; on a 3 or higher, one duplicate is hit and destroyed instead of you."
+}

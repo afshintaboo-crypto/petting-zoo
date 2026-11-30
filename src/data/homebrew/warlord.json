@@ -1,0 +1,270 @@
+{
+  "name": "Warlord (Tactical Support Martial)",
+  "sourceTag": "homebrew",
+  "classes": [
+    {
+      "id": "warlord",
+      "name": "Warlord",
+      "source": "Homebrew",
+      "sourceTag": "homebrew",
+      "description": "A battlefield commander who turns allies into a coordinated strike force through tactical commands, positioning, and leadership dice.",
+      "hitDie": 10,
+      "primaryAbilities": ["STR", "INT", "CHA"],
+      "savingThrowProficiencies": ["WIS", "CHA"],
+      "armorTraining": ["Light", "Medium", "Heavy", "Shields"],
+      "weaponProficiencies": ["Simple", "Martial"],
+      "skillChoices": {
+        "count": 2,
+        "options": [
+          "Athletics",
+          "History",
+          "Insight",
+          "Intimidation",
+          "Investigation",
+          "Medicine",
+          "Perception",
+          "Persuasion"
+        ]
+      },
+      "asiLevels": [4, 8, 12, 16, 19],
+      "spellcasting": null,
+      "resourcePools": [
+        {
+          "id": "leadership-dice",
+          "name": "Leadership Dice",
+          "minLevel": 1,
+          "maxByLevel": [2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8],
+          "resetOn": "short",
+          "description": "Expend Leadership Dice (d6 at Lv 1, d8 at Lv 5, d10 at Lv 11, d12 at Lv 17) to fuel Tactical Commands. Regains all on Short or Long Rest."
+        },
+        {
+          "id": "inspiring-surge",
+          "name": "Inspiring Surge",
+          "minLevel": 6,
+          "maxByLevel": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2],
+          "resetOn": "short",
+          "description": "Grant an ally an immediate extra weapon attack or cantrip cast using their Reaction. Regains on Short or Long Rest."
+        }
+      ],
+      "startingEquipmentOptions": [
+        {
+          "label": "Option A",
+          "items": [
+            "Chain Mail",
+            "Longsword",
+            "Shield",
+            "Javelins (4)",
+            "Explorer's Pack"
+          ],
+          "gold": 10
+        },
+        {
+          "label": "Option B",
+          "items": [
+            "Scale Mail",
+            "Halberd",
+            "Light Crossbow",
+            "Bolts (20)",
+            "Explorer's Pack"
+          ],
+          "gold": 15
+        },
+        {
+          "label": "Option C",
+          "items": [],
+          "gold": 155
+        }
+      ],
+      "subclasses": [
+        {
+          "id": "tactician",
+          "name": "Tactician",
+          "sourceTag": "homebrew",
+          "description": "An analytical strategist who exploits enemy openings, boosts initiative, and coordinates devastating flanking maneuvers.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Tactical Assessment",
+              "description": "You add your Intelligence modifier (minimum +1) to Initiative rolls, and when you roll Initiative, you can swap your Initiative result with that of one willing ally you can see."
+            },
+            {
+              "level": 3,
+              "name": "Analytical Gambit",
+              "description": "When an ally within 60 feet misses with an attack roll, you can use your Reaction and expend one Leadership Die to add the die roll to their attack roll, potentially turning the miss into a hit."
+            },
+            {
+              "level": 7,
+              "name": "Exploit Weakness",
+              "description": "When you use Help to aid an ally's attack against a creature, or grant an ally an attack via Tactical Command, the attack deals extra damage equal to your Intelligence modifier and ignores Resistance to Bludgeoning, Piercing, and Slashing damage."
+            },
+            {
+              "level": 11,
+              "name": "Calculated Reposition",
+              "description": "As a Bonus Action, choose up to three allies within 60 feet. Each chosen ally can immediately move up to half its Speed without provoking Opportunity Attacks."
+            },
+            {
+              "level": 15,
+              "name": "Checkmate",
+              "description": "When an ally within 60 feet scores a Critical Hit or reduces a hostile creature to 0 Hit Points, you regain one expended Leadership Die (once per round)."
+            },
+            {
+              "level": 18,
+              "name": "Grand Strategy",
+              "description": "At the start of your first turn in combat, you and all allies within 60 feet gain Advantage on attack rolls and saving throws until the end of your first turn."
+            }
+          ]
+        },
+        {
+          "id": "commander",
+          "name": "Commander",
+          "sourceTag": "homebrew",
+          "description": "A charismatic frontline leader who rallies morale, bolsters defenses, and leads charges from the vanguard.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Vanguard Presence",
+              "description": "You add your Charisma modifier (minimum +1) to Persuasion and Intimidation checks. When you use a Tactical Command that grants Temporary Hit Points, add your Charisma modifier to the amount granted."
+            },
+            {
+              "level": 3,
+              "name": "Shield Wall",
+              "description": "When a creature within 5 feet of you or an ally within 30 feet is hit by an attack, you can use your Reaction and expend a Leadership Die to add the die roll to the target's AC against that attack."
+            },
+            {
+              "level": 7,
+              "name": "Hold the Line",
+              "description": "Allies within 15 feet of you have Advantage on saving throws against being Frightened or moved against their will."
+            },
+            {
+              "level": 11,
+              "name": "Lead the Charge",
+              "description": "When you take the Attack action on your turn, you can forgo one attack to grant an ally within 60 feet the ability to immediately move up to their Speed toward an enemy and make one melee weapon attack with Advantage."
+            },
+            {
+              "level": 15,
+              "name": "Unbreakable Morale",
+              "description": "Whenever you use Rallying Cry or Second Wind-style healing, allies within 30 feet can also immediately end the Frightened or Charmed condition on themselves."
+            },
+            {
+              "level": 18,
+              "name": "Banner of Victory",
+              "description": "You emit a 30-foot aura of command. Allies starting their turn in the aura gain Temporary Hit Points equal to your Proficiency Bonus + your Charisma modifier."
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "level": 1,
+          "name": "Leadership Dice",
+          "description": "You have a pool of Leadership Dice (2d6 at Lv 1, scaling to 3d6 at Lv 2, 4d6 at Lv 4, 4d8 at Lv 5, 5d8 at Lv 7, 6d10 at Lv 11, 7d10 at Lv 15, 8d12 at Lv 17, 8d12 at Lv 19). Expended dice are regained on a Short or Long Rest."
+        },
+        {
+          "level": 1,
+          "name": "Tactical Commands",
+          "description": "You learn Tactical Commands fueled by Leadership Dice (save DC = 8 + PB + INT or CHA mod). At Lv 1 you know Commander's Strike (forgo one attack + Bonus Action to let an ally within 30 ft attack as a Reaction + Leadership Die damage), Rallying Cry (Bonus Action: ally within 30 ft gains Temp HP equal to Leadership Die + INT/CHA mod), and Covering Fire (distract a foe within 30 ft to grant an ally Advantage)."
+        },
+        {
+          "level": 1,
+          "name": "Weapon Mastery",
+          "description": "Your martial training allows you to use the Weapon Mastery properties of two kinds of Simple or Martial weapons of your choice. You can change your choices after a Long Rest."
+        },
+        {
+          "level": 2,
+          "name": "Battlefield Presence",
+          "description": "You gain a Fighting Style feat of your choice (Defense, Dueling, Interception, or Protection). You can also take the Help action as a Bonus Action at a range of 30 feet."
+        },
+        {
+          "level": 3,
+          "name": "Warlord Doctrine",
+          "description": "You choose a Warlord Doctrine subclass (Tactician or Commander), gaining specialized features at levels 3, 7, 11, 15, and 18."
+        },
+        {
+          "level": 4,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 5,
+          "name": "Extra Attack",
+          "description": "You can attack twice instead of once whenever you take the Attack action on your turn. Your Leadership Die increases to d8."
+        },
+        {
+          "level": 6,
+          "name": "Inspiring Surge",
+          "description": "When you take the Attack action, you can command one ally within 60 feet to immediately use their Reaction to make one weapon attack or cast a cantrip (no Leadership Die cost). Once per Short or Long Rest (twice at Lv 14)."
+        },
+        {
+          "level": 7,
+          "name": "Doctrine Feature",
+          "description": "You gain your Warlord Doctrine's level 7 feature (Exploit Weakness or Hold the Line), and gain a fifth Leadership Die."
+        },
+        {
+          "level": 8,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 9,
+          "name": "Urgent Orders",
+          "description": "As a Bonus Action, expend a Leadership Die to grant up to two allies within 60 feet an immediate 15-foot movement without provoking Opportunity Attacks, plus a bonus to their next saving throw equal to the die roll."
+        },
+        {
+          "level": 10,
+          "name": "Tactical Focus",
+          "description": "When you roll Initiative and have no Leadership Dice remaining, you immediately regain 2 Leadership Dice."
+        },
+        {
+          "level": 11,
+          "name": "Master Tactician",
+          "description": "Your Leadership Die increases to d10, you gain a sixth Leadership Die, and you unlock your Doctrine's level 11 feature."
+        },
+        {
+          "level": 12,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 13,
+          "name": "Decisive Maneuver",
+          "description": "When you use Commander's Strike or Inspiring Surge, the chosen ally can make two weapon attacks instead of one if they have the Extra Attack feature."
+        },
+        {
+          "level": 14,
+          "name": "Relentless Surge",
+          "description": "You can use Inspiring Surge twice between Short or Long Rests, and you can target a different ally with each use."
+        },
+        {
+          "level": 15,
+          "name": "Doctrine Feature",
+          "description": "You gain your Warlord Doctrine's level 15 feature (Checkmate or Unbreakable Morale), and your Leadership Dice pool increases to 7."
+        },
+        {
+          "level": 16,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 17,
+          "name": "Supreme Leadership",
+          "description": "Your Leadership Die increases to d12, and whenever you expend a Leadership Die to boost an ally's attack roll, saving throw, or Temporary HP, you can roll the die twice and take the higher result."
+        },
+        {
+          "level": 18,
+          "name": "Doctrine Feature",
+          "description": "You gain your Warlord Doctrine's level 18 pinnacle feature (Grand Strategy or Banner of Victory)."
+        },
+        {
+          "level": 19,
+          "name": "Epic Boon",
+          "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 20,
+          "name": "Master of War",
+          "description": "Once per turn, you can apply a Tactical Command that costs 1 Leadership Die without expending a die (rolling a d8 instead). Additionally, allies within 60 feet who can see or hear you add half your Proficiency Bonus (rounded down) to their Initiative rolls and saving throws."
+        }
+      ]
+    }
+  ]
+}

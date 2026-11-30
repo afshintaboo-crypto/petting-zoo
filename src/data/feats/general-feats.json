@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ability-score-improvement",
+    "name": "Ability Score Improvement",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+",
+    "prerequisites": {
+      "minLevel": 4
+    },
+    "description": "Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1 each. This feat can't increase an ability score above 20, and you can take this feat multiple times."
+  },
+  {
+    "id": "athlete",
+    "name": "Athlete",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+, STR 13+ or DEX 13+",
+    "prerequisites": {
+      "minLevel": 4
+    },
+    "description": "Increase your Strength or Dexterity by 1 (max 20), gain a Climb Speed equal to your Speed, stand up from Prone using only 5 feet of movement, and make a running Long or High Jump after moving only 5 feet."
+  },
+  {
+    "id": "dual-wielder",
+    "name": "Dual Wielder",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+, STR 13+ or DEX 13+",
+    "prerequisites": {
+      "minLevel": 4
+    },
+    "description": "Increase your Strength or Dexterity by 1 (max 20), make an extra attack as a Bonus Action with a different Melee weapon lacking Two-Handed when attacking with a Light weapon, and draw or stow two one-handed weapons at once."
+  },
+  {
+    "id": "war-caster",
+    "name": "War Caster",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+, Spellcasting or Pact Magic",
+    "prerequisites": {
+      "minLevel": 4,
+      "requiresSpellcasting": true
+    },
+    "description": "You have Advantage on Constitution saving throws to maintain Concentration. You can perform the Somatic components of spells even when you have weapons or a Shield in one or both hands, and you can use your Reaction to cast a spell as an Opportunity Attack."
+  },
+  {
+    "id": "fey-touched",
+    "name": "Fey Touched",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+",
+    "prerequisites": {
+      "minLevel": 4
+    },
+    "description": "You learn Misty Step and one level 1 Divination or Enchantment spell of your choice. You can cast each of these spells without expending a spell slot once per Long Rest, and you can also cast them using spell slots you have."
+  },
+  {
+    "id": "resilient",
+    "name": "Resilient",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+",
+    "prerequisites": {
+      "minLevel": 4
+    },
+    "description": "Choose one ability in which you lack saving throw proficiency. You gain proficiency in saving throws using the chosen ability."
+  },
+  {
+    "id": "great-weapon-master",
+    "name": "Great Weapon Master",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+, STR 13+",
+    "prerequisites": {
+      "minLevel": 4,
+      "minAbilities": { "STR": 13 }
+    },
+    "description": "When you hit a creature with a Heavy weapon as part of the Attack action on your turn, you can cause the weapon to deal extra damage equal to your Proficiency Bonus. When you score a Critical Hit or reduce a creature to 0 HP, you can make one melee attack as a Bonus Action."
+  },
+  {
+    "id": "sharpshooter",
+    "name": "Sharpshooter",
+    "source": "SRD 5.2",
+    "category": "General",
+    "prerequisite": "Level 4+, DEX 13+",
+    "prerequisites": {
+      "minLevel": 4,
+      "minAbilities": { "DEX": 13 }
+    },
+    "description": "Your ranged weapon attacks ignore Half Cover and Three-Quarters Cover, attacking at long range doesn't impose Disadvantage, and being within 5 feet of an enemy doesn't impose Disadvantage on your ranged attacks."
+  }
+]

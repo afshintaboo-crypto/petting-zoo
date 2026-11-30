@@ -1,0 +1,178 @@
+{
+  "id": "cleric",
+  "name": "Cleric",
+  "source": "SRD 5.2",
+  "description": "A devoted intermediary between the mortal world and the planes of the gods, wielding divine magic and sacred authority.",
+  "hitDie": 8,
+  "primaryAbilities": ["WIS"],
+  "savingThrowProficiencies": ["WIS", "CHA"],
+  "armorTraining": ["Light", "Medium", "Shields"],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "History",
+      "Insight",
+      "Medicine",
+      "Persuasion",
+      "Religion"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "life-domain",
+      "name": "Life Domain",
+      "description": "Channels vibrant positive energy to mend wounds, shield allies, and preserve life against the forces of death.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Disciple of Life",
+          "description": "When a spell you cast with a spell slot restores Hit Points to a creature, that creature regains additional Hit Points equal to 2 + the spell slot's level."
+        },
+        {
+          "level": 3,
+          "name": "Life Domain Spells",
+          "description": "You always have domain spells prepared: Aid, Bless, Cure Wounds, Lesser Restoration (Lv 3), Mass Healing Word, Revivify (Lv 5), Aura of Life, Death Ward (Lv 7), Greater Restoration, Mass Cure Wounds (Lv 9)."
+        },
+        {
+          "level": 3,
+          "name": "Preserve Life",
+          "description": "As a Magic action, expend Channel Divinity to restore Hit Points equal to five times your Cleric level divided among Bloodied creatures within 30 feet (up to half their Max HP)."
+        },
+        {
+          "level": 6,
+          "name": "Blessed Healer",
+          "description": "When you cast a healing spell with a spell slot that restores Hit Points to another creature, you also regain Hit Points equal to 2 + the spell slot's level."
+        },
+        {
+          "level": 17,
+          "name": "Supreme Healing",
+          "description": "Instead of rolling dice to restore Hit Points with a spell, you use the highest number possible for each die."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "WIS",
+    "focus": "Holy Symbol",
+    "ritualCasting": true,
+    "cantripsAtLevel1": 3,
+    "preparedSpellsAtLevel1": 4,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+    "preparedSpellsByLevel": [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 21, 22, 23, 24, 25],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [3],
+      "3": [4, 2],
+      "4": [4, 3],
+      "5": [4, 3, 2],
+      "6": [4, 3, 3],
+      "7": [4, 3, 3, 1],
+      "8": [4, 3, 3, 2],
+      "9": [4, 3, 3, 3, 1],
+      "10": [4, 3, 3, 3, 2],
+      "11": [4, 3, 3, 3, 2, 1],
+      "12": [4, 3, 3, 3, 2, 1],
+      "13": [4, 3, 3, 3, 2, 1, 1],
+      "14": [4, 3, 3, 3, 2, 1, 1],
+      "15": [4, 3, 3, 3, 2, 1, 1, 1],
+      "16": [4, 3, 3, 3, 2, 1, 1, 1],
+      "17": [4, 3, 3, 3, 2, 1, 1, 1, 1],
+      "18": [4, 3, 3, 3, 3, 1, 1, 1, 1],
+      "19": [4, 3, 3, 3, 3, 2, 1, 1, 1],
+      "20": [4, 3, 3, 3, 3, 2, 2, 1, 1]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Chain Shirt",
+        "Shield",
+        "Mace",
+        "Holy Symbol",
+        "Priest's Pack"
+      ],
+      "gold": 7
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 110
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Cleric spells using Wisdom, preparing a daily list of spells from the Cleric spell list after each Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Divine Order",
+      "description": "Choose Protector (Heavy armor training and Martial weapon proficiency) or Thaumaturge (one extra Cleric cantrip and +WIS mod to Arcana and Religion checks)."
+    },
+    {
+      "level": 2,
+      "name": "Channel Divinity",
+      "description": "Channel divine energy for Divine Spark (1d8 + WIS mod healing or Radiant/Necrotic damage) or Turn Undead, usable twice per Rest (scaling at levels 6 and 18)."
+    },
+    {
+      "level": 3,
+      "name": "Cleric Subclass",
+      "description": "You gain a Cleric domain subclass of your choice, granting domain spells and specialized divine powers."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Sear Undead",
+      "description": "When you use Turn Undead, you can roll a number of d8s equal to your Wisdom modifier and deal that much Radiant damage to each Undead that fails its save."
+    },
+    {
+      "level": 7,
+      "name": "Blessed Strikes",
+      "description": "Choose Divine Strike (+1d8 Radiant/Necrotic weapon damage once per turn) or Potent Spellcasting (+WIS mod to Cleric cantrip damage)."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 10,
+      "name": "Divine Intervention",
+      "description": "As a Magic action, cast any Cleric spell of level 5 or lower that doesn't require a Reaction without expending a spell slot or needing Material components, once per Long Rest."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 14,
+      "name": "Improved Blessed Strikes",
+      "description": "Divine Strike increases to 2d8, or Potent Spellcasting grants Temporary Hit Points equal to twice your Wisdom modifier to you or an ally when you deal cantrip damage."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Greater Divine Intervention",
+      "description": "When you use Divine Intervention, you can choose Wish, and after doing so you can't use Divine Intervention again until you finish 2d4 Long Rests."
+    }
+  ]
+}

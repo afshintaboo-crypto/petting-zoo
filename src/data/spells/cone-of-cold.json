@@ -1,0 +1,16 @@
+{
+  "id": "cone-of-cold",
+  "name": "Cone of Cold",
+  "source": "SRD 5.2",
+  "level": 5,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "Self (60-foot Cone)",
+  "components": { "verbal": true, "somatic": true, "material": "a small crystal or glass cone" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Druid", "Sorcerer", "Wizard"],
+  "description": "A blast of cold air erupts from your hands. Each creature in a 60-foot Cone makes a Constitution saving throw, taking 8d8 Cold damage on a failed save or half as much on a success.",
+  "higherLevel": "The damage increases by 1d8 for each spell slot level above 5."
+}

@@ -1,0 +1,186 @@
+{
+  "id": "warlock",
+  "name": "Warlock",
+  "source": "SRD 5.2",
+  "description": "An occult seeker bound by a pact with an otherworldly patron, wielding Eldritch Invocations and short-rest Pact Magic.",
+  "hitDie": 8,
+  "primaryAbilities": ["CHA"],
+  "savingThrowProficiencies": ["WIS", "CHA"],
+  "armorTraining": ["Light"],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcana",
+      "Deception",
+      "History",
+      "Intimidation",
+      "Investigation",
+      "Nature",
+      "Religion"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "fiend",
+      "name": "Fiend Patron",
+      "description": "Grants infernal resilience, fiery destructive magic, and dark blessings whenever foes fall before you.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Dark One's Blessing",
+          "description": "When you reduce an enemy within 10 feet of you to 0 Hit Points (or an enemy within 10 feet is reduced to 0 HP), you gain Temporary Hit Points equal to your Charisma modifier + your Warlock level."
+        },
+        {
+          "level": 3,
+          "name": "Fiend Spells",
+          "description": "You always have patron spells prepared: Burning Hands, Command, Scorching Ray, Suggestion (Lv 3), Fireball, Stinking Cloud (Lv 5), Fire Shield, Wall of Fire (Lv 7), Geas, Insect Plague (Lv 9)."
+        },
+        {
+          "level": 6,
+          "name": "Dark One's Own Luck",
+          "description": "When you make an ability check or saving throw, you can add 1d10 to the roll, usable Charisma modifier times (min 1) per Long Rest."
+        },
+        {
+          "level": 10,
+          "name": "Fiendish Resilience",
+          "description": "Whenever you finish a Short or Long Rest, choose one damage type (other than Force) to gain Resistance to until you choose another."
+        },
+        {
+          "level": 14,
+          "name": "Hurl Through Hell",
+          "description": "Once per Long Rest (or by expending a Pact Magic slot) when you hit a creature with an attack roll, banish it through the Lower Planes for 8d10 Psychic damage and the Incapacitated condition."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "CHA",
+    "focus": "Arcane Focus",
+    "ritualCasting": false,
+    "cantripsAtLevel1": 2,
+    "preparedSpellsAtLevel1": 2,
+    "level1SpellSlots": 1,
+    "cantripsByLevel": [2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+    "preparedSpellsByLevel": [2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15],
+    "spellSlotsByLevel": {
+      "1": [1],
+      "2": [2],
+      "3": [0, 2],
+      "4": [0, 2],
+      "5": [0, 0, 2],
+      "6": [0, 0, 2],
+      "7": [0, 0, 0, 2],
+      "8": [0, 0, 0, 2],
+      "9": [0, 0, 0, 0, 2],
+      "10": [0, 0, 0, 0, 2],
+      "11": [0, 0, 0, 0, 3],
+      "12": [0, 0, 0, 0, 3],
+      "13": [0, 0, 0, 0, 3],
+      "14": [0, 0, 0, 0, 3],
+      "15": [0, 0, 0, 0, 3],
+      "16": [0, 0, 0, 0, 3],
+      "17": [0, 0, 0, 0, 4],
+      "18": [0, 0, 0, 0, 4],
+      "19": [0, 0, 0, 0, 4],
+      "20": [0, 0, 0, 0, 4]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Leather Armor",
+        "Sickle",
+        "Daggers (2)",
+        "Arcane Focus (Orb)",
+        "Book (occult lore)",
+        "Scholar's Pack"
+      ],
+      "gold": 15
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 100
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Eldritch Invocations",
+      "description": "You unearth fragments of forbidden knowledge, gaining 1 Eldritch Invocation at level 1 (such as Pact of the Blade, Pact of the Chain, or Pact of the Tome), scaling up to 10 invocations at level 18."
+    },
+    {
+      "level": 1,
+      "name": "Pact Magic",
+      "description": "You cast Warlock spells using Charisma. Your Pact Magic spell slots are always cast at your highest Pact Magic slot level (up to 5th level) and are regained on a Short or Long Rest."
+    },
+    {
+      "level": 2,
+      "name": "Magical Cunning",
+      "description": "Once per Long Rest, you can perform an esoteric rite for 1 minute to regain expended Pact Magic spell slots equal to half your maximum (round up)."
+    },
+    {
+      "level": 3,
+      "name": "Warlock Subclass",
+      "description": "You gain a Warlock patron subclass of your choice, granting patron spells and otherworldly gifts."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Contact Patron",
+      "description": "You always have Contact Other Plane prepared, and you can cast it once per Long Rest without expending a spell slot to contact your patron (automatically succeeding on the save)."
+    },
+    {
+      "level": 11,
+      "name": "Mystic Arcanum (Level 6)",
+      "description": "Choose one level 6 Warlock spell as an arcanum; you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 13,
+      "name": "Mystic Arcanum (Level 7)",
+      "description": "Choose one level 7 Warlock spell as an arcanum; you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 15,
+      "name": "Mystic Arcanum (Level 8)",
+      "description": "Choose one level 8 Warlock spell as an arcanum; you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 17,
+      "name": "Mystic Arcanum (Level 9)",
+      "description": "Choose one level 9 Warlock spell as an arcanum; you can cast it once per Long Rest without expending a spell slot."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Eldritch Master",
+      "description": "When you use Magical Cunning, you regain all of your expended Pact Magic spell slots."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "resurrection",
+  "name": "Resurrection",
+  "source": "SRD 5.2",
+  "level": 7,
+  "school": "Necromancy",
+  "castingTime": "1 hour",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "a diamond worth 1,000+ GP, which the spell consumes" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Cleric"],
+  "description": "You touch a dead creature that has been dead for no more than a century, didn't die of old age, and isn't Undead. If its soul is free and willing, the target returns to life with all its Hit Points, restored body parts, and cured nonmagical diseases."
+}

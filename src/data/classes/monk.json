@@ -1,0 +1,197 @@
+{
+  "id": "monk",
+  "name": "Monk",
+  "source": "SRD 5.2",
+  "description": "A disciplined martial artist who channels inner focus into lightning-fast strikes, supernatural agility, and unarmored resilience.",
+  "hitDie": 8,
+  "primaryAbilities": ["DEX", "WIS"],
+  "savingThrowProficiencies": ["STR", "DEX"],
+  "armorTraining": [],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Acrobatics",
+      "Athletics",
+      "History",
+      "Insight",
+      "Religion",
+      "Stealth"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "open-hand",
+      "name": "Warrior of the Open Hand",
+      "description": "Masters of unarmed martial arts who manipulate their foes' balance, heal their own wounds, and unleash devastating vibrations.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Open Hand Technique",
+          "description": "Whenever you hit a creature with an attack granted by your Flurry of Blows, you can impose Addle (no Opportunity Attacks), Push (15 ft. on failed STR save), or Topple (Prone on failed DEX save)."
+        },
+        {
+          "level": 6,
+          "name": "Wholeness of Body",
+          "description": "As a Bonus Action, roll your Martial Arts die and regain Hit Points equal to the roll plus your Wisdom modifier, usable Wisdom modifier times (min 1) per Long Rest."
+        },
+        {
+          "level": 11,
+          "name": "Fleet Step",
+          "description": "When you take a Bonus Action other than Step of the Wind, you can also use Step of the Wind immediately after that Bonus Action."
+        },
+        {
+          "level": 17,
+          "name": "Quivering Palm",
+          "description": "Spend 4 Focus Points on an Unarmed Strike hit to set lethal vibrations; later as an Action force a CON save dealing 10d12 Force damage on a fail or half on a success."
+        }
+      ]
+    }
+  ],
+  "spellcasting": null,
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Spear",
+        "Daggers (5)",
+        "Artisan's Tools or Musical Instrument",
+        "Explorer's Pack"
+      ],
+      "gold": 11
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Martial Arts",
+      "description": "While unarmed or wielding only Monk weapons and wearing no armor or Shield, you can use Dexterity for attack/damage, make a Bonus Action Unarmed Strike, and roll your Martial Arts die (d6, scaling to d8/d10/d12)."
+    },
+    {
+      "level": 1,
+      "name": "Unarmored Defense",
+      "description": "While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers."
+    },
+    {
+      "level": 2,
+      "name": "Monk's Focus",
+      "description": "You gain Focus Points equal to your Monk level (regained on a Short or Long Rest) to fuel Flurry of Blows, Patient Defense, and Step of the Wind."
+    },
+    {
+      "level": 2,
+      "name": "Unarmored Movement",
+      "description": "Your Speed increases by 10 feet while you aren't wearing armor or wielding a Shield (scaling up to +30 feet at level 18)."
+    },
+    {
+      "level": 2,
+      "name": "Uncanny Metabolism",
+      "description": "When you roll Initiative, once per Long Rest you can regain all expended Focus Points and roll your Martial Arts die to regain HP equal to the roll plus your Monk level."
+    },
+    {
+      "level": 3,
+      "name": "Deflect Attacks",
+      "description": "As a Reaction when an attack roll hits you and deals Bludgeoning, Piercing, or Slashing damage, reduce the damage by 1d10 + your Dexterity modifier + your Monk level, and spend 1 Focus Point to redirect it if reduced to 0."
+    },
+    {
+      "level": 3,
+      "name": "Monk Subclass",
+      "description": "You gain a Monk subclass of your choice, representing your specialized monastic tradition."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 4,
+      "name": "Slow Fall",
+      "description": "As a Reaction when you fall, reduce any falling damage you take by an amount equal to five times your Monk level."
+    },
+    {
+      "level": 5,
+      "name": "Extra Attack",
+      "description": "You can attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 5,
+      "name": "Stunning Strike",
+      "description": "Once per turn when you hit a creature with a Monk weapon or Unarmed Strike, spend 1 Focus Point to force a CON save or apply the Stunned condition until the start of your next turn."
+    },
+    {
+      "level": 6,
+      "name": "Empowered Strikes",
+      "description": "Whenever you deal damage with an Unarmed Strike, it can deal your choice of Force damage or its normal damage type."
+    },
+    {
+      "level": 7,
+      "name": "Evasion",
+      "description": "When subjected to an effect that allows a Dexterity saving throw for half damage, you take no damage on a success and only half damage on a failure."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Acrobatic Movement",
+      "description": "While unarmored, you can move along vertical surfaces and across liquids on your turn without falling during the movement."
+    },
+    {
+      "level": 10,
+      "name": "Heightened Focus",
+      "description": "Flurry of Blows grants three Unarmed Strikes, Patient Defense grants Temporary HP, and Step of the Wind lets you bring a willing creature."
+    },
+    {
+      "level": 10,
+      "name": "Self-Restoration",
+      "description": "Through sheer force of will, you can remove the Charmed, Frightened, or Poisoned condition from yourself at the end of each of your turns."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 13,
+      "name": "Deflect Energy",
+      "description": "Your Deflect Attacks feature now works against attacks that deal any damage type, not just Bludgeoning, Piercing, or Slashing."
+    },
+    {
+      "level": 14,
+      "name": "Disciplined Survivor",
+      "description": "You gain proficiency in all saving throws, and whenever you fail a saving throw you can spend 1 Focus Point to reroll it."
+    },
+    {
+      "level": 15,
+      "name": "Perfect Focus",
+      "description": "When you roll Initiative and don't use Uncanny Metabolism, you regain expended Focus Points until you have 4 if you have fewer than 4."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Superior Defense",
+      "description": "At the start of your turn, you can spend 3 Focus Points to gain Resistance to all damage except Force damage for 1 minute."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Body and Mind",
+      "description": "Your Dexterity and Wisdom scores increase by 4, to a maximum of 25."
+    }
+  ]
+}

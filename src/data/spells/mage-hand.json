@@ -1,0 +1,19 @@
+{
+  "id": "mage-hand",
+  "name": "Mage Hand",
+  "source": "SRD 5.2",
+  "level": 0,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "30 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": null
+  },
+  "duration": "1 minute",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. As a Magic action, you can move the hand up to 30 feet and use it to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. The hand can't attack, activate magic items, or carry more than 10 pounds."
+}

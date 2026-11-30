@@ -1,0 +1,15 @@
+{
+  "id": "sunburst",
+  "name": "Sunburst",
+  "source": "SRD 5.2",
+  "level": 8,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "150 feet",
+  "components": { "verbal": true, "somatic": true, "material": "fire and a piece of sunstone" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Cleric", "Druid", "Sorcerer", "Wizard"],
+  "description": "Brilliant sunlight flashes in a 60-foot-radius Sphere centered on a point you choose within range. Each creature in the light makes a Constitution saving throw, taking 12d6 Radiant damage and becoming Blinded on a failed save."
+}

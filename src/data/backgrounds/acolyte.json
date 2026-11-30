@@ -1,0 +1,45 @@
+{
+  "id": "acolyte",
+  "name": "Acolyte",
+  "source": "SRD 5.2",
+  "description": "You devoted yourself to service in a temple, performing sacred rites and studying religious traditions.",
+  "abilityScoreBoost": {
+    "choices": ["INT", "WIS", "CHA"],
+    "options": [
+      {
+        "label": "+2 to one and +1 to another",
+        "distribution": [2, 1]
+      },
+      {
+        "label": "+1 to all three",
+        "distribution": [1, 1, 1]
+      }
+    ]
+  },
+  "originFeat": {
+    "id": "magic-initiate-cleric",
+    "name": "Magic Initiate (Cleric)",
+    "category": "Origin",
+    "description": "You learn two cantrips of your choice from the Cleric spell list and one level 1 Cleric spell, which you always have prepared and can cast once per Long Rest without a spell slot (or using any spell slots you have)."
+  },
+  "skillProficiencies": ["Insight", "Religion"],
+  "toolProficiency": "Calligrapher's Supplies",
+  "equipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Calligrapher's Supplies",
+        "Book (prayers)",
+        "Holy Symbol",
+        "Parchment (10 sheets)",
+        "Robe"
+      ],
+      "gold": 8
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ]
+}

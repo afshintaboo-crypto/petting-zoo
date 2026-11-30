@@ -1,0 +1,16 @@
+{
+  "id": "command",
+  "name": "Command",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Enchantment",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Cleric", "Paladin"],
+  "description": "You speak a one-word command (Approach, Drop, Flee, Grovel, or Halt) to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn.",
+  "higherLevel": "You can affect one additional creature for each spell slot level above 1."
+}

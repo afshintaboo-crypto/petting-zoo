@@ -1,0 +1,16 @@
+{
+  "id": "spiritual-weapon",
+  "name": "Spiritual Weapon",
+  "source": "SRD 5.2",
+  "level": 2,
+  "school": "Evocation",
+  "castingTime": "Bonus Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Cleric"],
+  "description": "You create a floating, spectral force that resembles a weapon in an unoccupied space within range and make a melee spell attack against a creature within 5 feet of it, dealing 1d8 + your spellcasting ability modifier Force damage on a hit. You can move it up to 20 feet and repeat the attack as a Bonus Action on later turns.",
+  "higherLevel": "The damage increases by 1d8 for each spell slot level above 2."
+}

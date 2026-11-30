@@ -1,0 +1,214 @@
+{
+  "id": "ranger",
+  "name": "Ranger",
+  "source": "SRD 5.2",
+  "description": "A keen-eyed hunter and wilderness scout who blends martial precision, primal magic, and relentless tracking.",
+  "hitDie": 10,
+  "primaryAbilities": ["DEX", "WIS"],
+  "savingThrowProficiencies": ["STR", "DEX"],
+  "armorTraining": ["Light", "Medium", "Shields"],
+  "weaponProficiencies": ["Simple", "Martial"],
+  "skillChoices": {
+    "count": 3,
+    "options": [
+      "Animal Handling",
+      "Athletics",
+      "Insight",
+      "Investigation",
+      "Nature",
+      "Perception",
+      "Stealth",
+      "Survival"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "description": "Specializes in stalking deadly quarry, adapting defensive and offensive tactics to overcome any foe.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Hunter's Lore",
+          "description": "While a creature is marked by your Hunter's Mark, you know whether that creature has any Immunities, Resistances, or Vulnerabilities, and if it has any, you know what they are."
+        },
+        {
+          "level": 3,
+          "name": "Hunter's Prey",
+          "description": "Choose Colossus Slayer (extra 1d8 weapon damage once per turn to a wounded target) or Horde Breaker (one extra weapon attack against a second creature within 5 feet of the first)."
+        },
+        {
+          "level": 7,
+          "name": "Defensive Tactics",
+          "description": "Choose Evasion (take no damage on successful DEX saves) or Uncanny Dodge (halve an attack's damage against you as a Reaction)."
+        },
+        {
+          "level": 11,
+          "name": "Superior Hunter's Prey",
+          "description": "Once per turn when you deal damage to a creature marked by your Hunter's Mark, you can also deal your Hunter's Mark extra damage to a different creature within 30 feet of it."
+        },
+        {
+          "level": 15,
+          "name": "Superior Hunter's Defense",
+          "description": "Choose Evasion or Uncanny Dodge (whichever you didn't choose at level 7)."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "WIS",
+    "focus": "Druidic Focus",
+    "ritualCasting": false,
+    "cantripsAtLevel1": 0,
+    "preparedSpellsAtLevel1": 2,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "preparedSpellsByLevel": [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [2],
+      "3": [3],
+      "4": [3],
+      "5": [4, 2],
+      "6": [4, 2],
+      "7": [4, 3],
+      "8": [4, 3],
+      "9": [4, 3, 2],
+      "10": [4, 3, 2],
+      "11": [4, 3, 3],
+      "12": [4, 3, 3],
+      "13": [4, 3, 3, 1],
+      "14": [4, 3, 3, 1],
+      "15": [4, 3, 3, 2],
+      "16": [4, 3, 3, 2],
+      "17": [4, 3, 3, 3, 1],
+      "18": [4, 3, 3, 3, 1],
+      "19": [4, 3, 3, 3, 2],
+      "20": [4, 3, 3, 3, 2]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Studded Leather Armor",
+        "Scimitar",
+        "Shortsword",
+        "Longbow",
+        "Arrows (20)",
+        "Quiver",
+        "Druidic Focus (Sprig of Mistletoe)",
+        "Explorer's Pack"
+      ],
+      "gold": 7
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 150
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Ranger spells using Wisdom, preparing a daily list of spells after each Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Favored Enemy",
+      "description": "You always have Hunter's Mark prepared, and you can cast it twice per Long Rest without expending a spell slot (scaling at levels 5, 9, 13, and 17)."
+    },
+    {
+      "level": 1,
+      "name": "Weapon Mastery",
+      "description": "Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency."
+    },
+    {
+      "level": 2,
+      "name": "Deft Explorer",
+      "description": "You gain Expertise in one skill proficiency and learn two additional languages of your choice."
+    },
+    {
+      "level": 2,
+      "name": "Fighting Style",
+      "description": "You gain a Fighting Style feat of your choice, or Druidic Warrior (two Druid cantrips)."
+    },
+    {
+      "level": 3,
+      "name": "Ranger Subclass",
+      "description": "You gain a Ranger subclass of your choice, representing your specialized hunting tradition."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Extra Attack",
+      "description": "You can attack twice instead of once whenever you take the Attack action on your turn."
+    },
+    {
+      "level": 6,
+      "name": "Roving",
+      "description": "Your Speed increases by 10 feet while you aren't wearing Heavy armor, and you gain a Climb Speed and a Swim Speed equal to your Speed."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Expertise",
+      "description": "You gain Expertise in two of your skill proficiencies of your choice."
+    },
+    {
+      "level": 10,
+      "name": "Tireless",
+      "description": "As a Magic action, gain Temporary HP equal to 1d8 + WIS mod (WIS mod times per Long Rest), and Short Rests reduce your Exhaustion level by 1."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 13,
+      "name": "Relentless Hunter",
+      "description": "Taking damage can't break your Concentration on Hunter's Mark."
+    },
+    {
+      "level": 14,
+      "name": "Nature's Veil",
+      "description": "As a Bonus Action, become Invisible until the end of your next turn, usable Wisdom modifier times (min 1) per Long Rest."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 17,
+      "name": "Precise Hunter",
+      "description": "You have Advantage on attack rolls against the creature currently marked by your Hunter's Mark."
+    },
+    {
+      "level": 18,
+      "name": "Feral Senses",
+      "description": "Your connection to the forces of nature grants you Blindsight with a range of 30 feet."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Foe Slayer",
+      "description": "The damage die of your Hunter's Mark is a d10 rather than a d6."
+    }
+  ]
+}

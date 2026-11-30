@@ -1,0 +1,15 @@
+{
+  "id": "shield-of-faith",
+  "name": "Shield of Faith",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Abjuration",
+  "castingTime": "Bonus Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a prayer scroll" },
+  "duration": "Concentration, up to 10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Cleric", "Paladin"],
+  "description": "A shimmering field surrounds a creature of your choice within range, granting it a +2 bonus to Armor Class for the duration."
+}

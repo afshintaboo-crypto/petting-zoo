@@ -1,0 +1,15 @@
+{
+  "id": "polymorph",
+  "name": "Polymorph",
+  "source": "SRD 5.2",
+  "level": 4,
+  "school": "Transmutation",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": "a caterpillar cocoon" },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Druid", "Sorcerer", "Wizard"],
+  "description": "You attempt to transform a creature that you can see within range into a Beast of Challenge Rating equal to or less than the target's Challenge Rating or level."
+}

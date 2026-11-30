@@ -1,0 +1,15 @@
+{
+  "id": "faerie-fire",
+  "name": "Faerie Fire",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Druid"],
+  "description": "Objects in a 20-foot Cube within range are outlined in blue, green, or violet light. Any creature in the Cube must succeed on a Dexterity saving throw or also be outlined in light, granting Advantage on attack rolls against it and preventing it from benefiting from Invisible."
+}

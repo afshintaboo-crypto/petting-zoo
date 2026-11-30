@@ -1,0 +1,255 @@
+{
+  "name": "Pugilist (Unarmed Brawler)",
+  "sourceTag": "homebrew",
+  "classes": [
+    {
+      "id": "pugilist",
+      "name": "Pugilist",
+      "source": "Homebrew",
+      "sourceTag": "homebrew",
+      "description": "A gritty, relentless street brawler who relies on raw grit, heavy fists, and sheer Moxie to outlast and overpower foes.",
+      "hitDie": 10,
+      "primaryAbilities": ["STR", "CON"],
+      "savingThrowProficiencies": ["STR", "CON"],
+      "armorTraining": ["Light"],
+      "weaponProficiencies": ["Simple", "Improvised Weapons"],
+      "skillChoices": {
+        "count": 2,
+        "options": [
+          "Acrobatics",
+          "Athletics",
+          "Deception",
+          "Intimidation",
+          "Perception",
+          "Sleight of Hand",
+          "Stealth"
+        ]
+      },
+      "asiLevels": [4, 8, 12, 16, 19],
+      "spellcasting": null,
+      "resourcePools": [
+        {
+          "id": "moxie-points",
+          "name": "Moxie Points",
+          "minLevel": 2,
+          "maxByLevel": [0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+          "resetOn": "short",
+          "description": "Fuel Old One-Two, Stick and Move, and Shake It Off. Regains all expended points on a Short or Long Rest."
+        },
+        {
+          "id": "brace-up",
+          "name": "Brace Up",
+          "minLevel": 1,
+          "maxByLevel": [1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+          "resetOn": "short",
+          "description": "Bonus Action to gain Temporary Hit Points equal to 1d6 + Pugilist level + CON modifier. Regains on Short or Long Rest."
+        }
+      ],
+      "startingEquipmentOptions": [
+        {
+          "label": "Option A",
+          "items": [
+            "Leather Armor",
+            "Handaxes (2)",
+            "Dungeoneer's Pack"
+          ],
+          "gold": 15
+        },
+        {
+          "label": "Option B",
+          "items": [
+            "Greatclub",
+            "Javelins (4)",
+            "Explorer's Pack"
+          ],
+          "gold": 20
+        },
+        {
+          "label": "Option C",
+          "items": [],
+          "gold": 125
+        }
+      ],
+      "subclasses": [
+        {
+          "id": "squared-circle",
+          "name": "Squared Circle",
+          "sourceTag": "homebrew",
+          "description": "Grappling specialists and pit-fighting champions who dominate the ring with slams, chokeholds, and ironclad crowd control.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Groundwork",
+              "description": "You gain proficiency (or Expertise if already proficient) in Athletics. You can attempt to Grapple or Shove a creature as a Bonus Action immediately after hitting it with an Unarmed Strike, and you can Grapple creatures up to two sizes larger than you."
+            },
+            {
+              "level": 6,
+              "name": "Meat Shield",
+              "description": "While you have a creature Grappled, you have Half Cover against attacks from other creatures, and whenever a creature misses you with a melee attack while you have a target Grappled, you can spend 1 Moxie Point as a Reaction to redirect that attack to the Grappled creature."
+            },
+            {
+              "level": 11,
+              "name": "Heavyweight Slam",
+              "description": "When you hit a creature you have Grappled with an Unarmed Strike, you can spend 2 Moxie Points to slam it into the ground: it takes an extra 2d8 Bludgeoning damage, is knocked Prone, and must succeed on a Constitution saving throw or be Stunned until the end of your next turn."
+            },
+            {
+              "level": 17,
+              "name": "Undisputed Champion",
+              "description": "Creatures have Disadvantage on ability checks and saving throws to escape your Grapple. Once per turn when you hit a Grappled creature, you deal maximum damage with your Fisticuffs die."
+            }
+          ]
+        },
+        {
+          "id": "sweet-science",
+          "name": "Sweet Science",
+          "sourceTag": "homebrew",
+          "description": "Disciplined technical boxers who weave through blows, counterpunch with surgical precision, and shatter guards with knockout combinations.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Cross Counter",
+              "description": "When a creature misses you with a melee attack, you can use your Reaction and spend 1 Moxie Point to make an Unarmed Strike against it. If it hits, you also gain Temporary Hit Points equal to your Constitution modifier (minimum 1)."
+            },
+            {
+              "level": 6,
+              "name": "One, Two, Three, Floor",
+              "description": "When you use Old One-Two and hit the same creature with both Bonus Action Unarmed Strikes, you can spend 1 additional Moxie Point to force it to make a Constitution saving throw or be knocked Prone and lose its Reaction until the start of its next turn."
+            },
+            {
+              "level": 11,
+              "name": "Float Like a Butterfly",
+              "description": "When you use Stick and Move (Dash or Disengage via Moxie), your AC increases by +2 against Opportunity Attacks and melee attacks until the start of your next turn, and your Speed increases by 10 feet."
+            },
+            {
+              "level": 17,
+              "name": "Knockout Blow",
+              "description": "Once per Short or Long Rest, when you hit a creature with an Unarmed Strike, you can spend 3 Moxie Points to deliver a devastating uppercut: the target takes an extra 6d10 Bludgeoning damage and must succeed on a Constitution saving throw or be Incapacitated until the end of your next turn."
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "level": 1,
+          "name": "Fisticuffs",
+          "description": "Your Unarmed Strikes and Simple Melee weapons without the Heavy or Two-Handed properties (as well as Improvised Weapons) deal 1d6 Bludgeoning damage (scaling to 1d8 at Lv 5, 1d10 at Lv 11, 1d12 at Lv 17), and you can make one Unarmed Strike as a Bonus Action whenever you take the Attack action with an Unarmed Strike or Fisticuffs weapon."
+        },
+        {
+          "level": 1,
+          "name": "Iron Chin",
+          "description": "While wearing no armor and wielding no shield, your Armor Class equals 12 + your Constitution modifier (or 10 + DEX + CON if higher). You also have Advantage on Constitution saving throws against being Stunned."
+        },
+        {
+          "level": 1,
+          "name": "Brace Up",
+          "description": "As a Bonus Action, you can steel your nerves to gain Temporary Hit Points equal to 1d6 + your Pugilist level + your Constitution modifier. You can use this once per Short or Long Rest (twice at Lv 4, three times at Lv 10)."
+        },
+        {
+          "level": 1,
+          "name": "Weapon Mastery",
+          "description": "Your street-fighting mastery lets you apply the Sap, Push, or Topple Weapon Mastery property to your Unarmed Strikes (choose one per Long Rest), plus one Simple weapon of your choice."
+        },
+        {
+          "level": 2,
+          "name": "Moxie",
+          "description": "You gain a pool of Moxie Points equal to your Pugilist level, regained on a Short or Long Rest. You can spend 1 Moxie Point to use: Old One-Two (make two Unarmed Strikes as a Bonus Action instead of one), Stick and Move (Dash or Disengage as a Bonus Action), or Shake It Off (end the Charmed or Frightened condition on yourself as a Bonus Action)."
+        },
+        {
+          "level": 3,
+          "name": "Fight Club",
+          "description": "You join a Fight Club subclass (Squared Circle or Sweet Science), gaining specialized brawling features at levels 3, 6, 11, and 17."
+        },
+        {
+          "level": 4,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 5,
+          "name": "Extra Attack",
+          "description": "You can attack twice instead of once whenever you take the Attack action on your turn. Your Fisticuffs die increases to 1d8."
+        },
+        {
+          "level": 5,
+          "name": "Haymaker",
+          "description": "Before you make a melee attack with an Unarmed Strike or Fisticuffs weapon, you can choose to swing wild (forgoing Advantage on the attack); if the attack hits, it deals an extra Fisticuffs die of damage."
+        },
+        {
+          "level": 6,
+          "name": "Fight Club Feature",
+          "description": "You gain your Fight Club's level 6 feature (Meat Shield or One, Two, Three, Floor), and your Unarmed Strikes count as magical for overcoming Resistance and Immunity."
+        },
+        {
+          "level": 7,
+          "name": "Dig Deep",
+          "description": "When you fail a Strength, Dexterity, or Constitution saving throw, you can spend 1 Moxie Point as a Reaction to reroll the saving throw and add your Constitution modifier (minimum +1) to the new roll."
+        },
+        {
+          "level": 8,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 9,
+          "name": "Bloodied But Unbowed",
+          "description": "When you are Bloodied (at or below half your maximum Hit Points) at the start of your turn, you gain Temporary Hit Points equal to your Constitution modifier (minimum 1) and deal +2 damage on your first Unarmed Strike each turn."
+        },
+        {
+          "level": 10,
+          "name": "School of Hard Knocks",
+          "description": "You gain Resistance to Bludgeoning, Piercing, and Slashing damage from nonmagical attacks, and you can use Brace Up up to three times per Short or Long Rest."
+        },
+        {
+          "level": 11,
+          "name": "Fight Club Feature",
+          "description": "Your Fisticuffs die increases to 1d10, and you gain your Fight Club's level 11 feature (Heavyweight Slam or Float Like a Butterfly)."
+        },
+        {
+          "level": 12,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 13,
+          "name": "Rabble Rouser",
+          "description": "You have Advantage on Charisma (Intimidation) and Charisma (Persuasion) checks when dealing with commoners, criminals, and mercenaries, and you can spend 1 Moxie Point to gain Advantage on any Strength (Athletics) check."
+        },
+        {
+          "level": 14,
+          "name": "Diamond Soul Grit",
+          "description": "You gain proficiency in all saving throws. Whenever you fail a saving throw, you can spend 1 Moxie Point to reroll it."
+        },
+        {
+          "level": 15,
+          "name": "Down But Not Out",
+          "description": "When you are reduced to 0 Hit Points but not killed outright, you can spend 2 Moxie Points (no action required) to drop to 1 Hit Point instead and immediately make one Unarmed Strike against a creature within reach."
+        },
+        {
+          "level": 16,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 17,
+          "name": "Fight Club Feature",
+          "description": "Your Fisticuffs die increases to 1d12, and you gain your Fight Club's level 17 pinnacle feature (Undisputed Champion or Knockout Blow)."
+        },
+        {
+          "level": 18,
+          "name": "Herculean",
+          "description": "Your carrying capacity is doubled, your jump distances are doubled, and you deal double damage to objects and structures with your Unarmed Strikes."
+        },
+        {
+          "level": 19,
+          "name": "Epic Boon",
+          "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 20,
+          "name": "Peak Physical Condition",
+          "description": "Your Strength and Constitution scores increase by 4, to a maximum of 24. Additionally, whenever you roll Initiative and have fewer than 4 Moxie Points remaining, you regain Moxie Points until you have 4."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "wizard",
+  "name": "Wizard",
+  "source": "SRD 5.2",
+  "description": "A scholarly magic-user who commands arcane spells recorded in a treasured spellbook.",
+  "hitDie": 6,
+  "primaryAbilities": ["INT"],
+  "savingThrowProficiencies": ["INT", "WIS"],
+  "armorTraining": [],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 2,
+    "options": [
+      "Arcana",
+      "History",
+      "Insight",
+      "Investigation",
+      "Medicine",
+      "Nature",
+      "Religion"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "spellcasting": {
+    "ability": "INT",
+    "focus": "Arcane Focus or Spellbook",
+    "ritualCasting": true,
+    "cantripsAtLevel1": 3,
+    "preparedSpellsAtLevel1": 4,
+    "spellbookSpellsAtLevel1": 6,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+    "preparedSpellsByLevel": [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 21, 22, 23, 24, 25],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [3],
+      "3": [4, 2],
+      "4": [4, 3],
+      "5": [4, 3, 2],
+      "6": [4, 3, 3],
+      "7": [4, 3, 3, 1],
+      "8": [4, 3, 3, 2],
+      "9": [4, 3, 3, 3, 1],
+      "10": [4, 3, 3, 3, 2],
+      "11": [4, 3, 3, 3, 2, 1],
+      "12": [4, 3, 3, 3, 2, 1],
+      "13": [4, 3, 3, 3, 2, 1, 1],
+      "14": [4, 3, 3, 3, 2, 1, 1],
+      "15": [4, 3, 3, 3, 2, 1, 1, 1],
+      "16": [4, 3, 3, 3, 2, 1, 1, 1],
+      "17": [4, 3, 3, 3, 2, 1, 1, 1, 1],
+      "18": [4, 3, 3, 3, 3, 1, 1, 1, 1],
+      "19": [4, 3, 3, 3, 3, 2, 1, 1, 1],
+      "20": [4, 3, 3, 3, 3, 2, 2, 1, 1]
+    }
+  },
+  "subclasses": [
+    {
+      "id": "evoker",
+      "name": "Evoker",
+      "description": "Specializes in destructive elemental and force magic, shaping spells around allies and maximizing evocation damage.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Evocation Savant",
+          "description": "Choose two Wizard spells from the Evocation school (level 2 or lower) to add to your spellbook for free, and gain one additional Evocation spell whenever you gain access to a new spell level."
+        },
+        {
+          "level": 3,
+          "name": "Potent Cantrip",
+          "description": "Your damaging cantrips affect even creatures that avoid the brunt of the effect; when a creature succeeds on a saving throw against your cantrip, it takes half the cantrip's damage (if any) and suffers no additional effect."
+        },
+        {
+          "level": 6,
+          "name": "Sculpt Spells",
+          "description": "When you cast an Evocation spell that affects other creatures you can see, you can choose a number of them equal to 1 + the spell's level to automatically succeed on their saving throws and take no damage."
+        },
+        {
+          "level": 10,
+          "name": "Empowered Evocation",
+          "description": "You can add your Intelligence modifier (minimum +1) to one damage roll of any Wizard Evocation spell you cast."
+        },
+        {
+          "level": 14,
+          "name": "Overchannel",
+          "description": "When you cast a Wizard spell of level 1–5 that deals damage, you can deal maximum damage with that spell."
+        }
+      ]
+    }
+  ],
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Daggers (2)",
+        "Arcane Focus (Quarterstaff)",
+        "Robe",
+        "Spellbook",
+        "Scholar's Pack"
+      ],
+      "gold": 5
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 55
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Wizard spells using Intelligence, maintaining a spellbook of arcane spells and preparing a daily list after each Long Rest."
+    },
+    {
+      "level": 1,
+      "name": "Ritual Adept",
+      "description": "You can cast any spell as a Ritual if that spell has the Ritual tag and the spell is in your spellbook; you needn't have the spell prepared."
+    },
+    {
+      "level": 1,
+      "name": "Arcane Recovery",
+      "description": "When you finish a Short Rest, you can recover expended spell slots with a combined level equal to no more than half your Wizard level (round up), none of which can be level 6 or higher."
+    },
+    {
+      "level": 2,
+      "name": "Scholar",
+      "description": "You gain Expertise in one skill in which you have proficiency from the Wizard skill list (Arcana, History, Investigation, Medicine, Nature, or Religion)."
+    },
+    {
+      "level": 3,
+      "name": "Wizard Subclass",
+      "description": "You gain a Wizard subclass of your choice, representing your specialized arcane tradition."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Memorize Spell",
+      "description": "Whenever you finish a Short Rest, you can study your spellbook and replace one of the level 1+ Wizard spells you have prepared with another level 1+ spell from your spellbook."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Spell Mastery",
+      "description": "Choose a level 1 and a level 2 Wizard spell in your spellbook that have a casting time of an Action. You always have them prepared and can cast each at its lowest level without expending a spell slot."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Signature Spells",
+      "description": "Choose two level 3 Wizard spells in your spellbook. They are always prepared, don't count against your prepared limit, and you can cast each once per Short or Long Rest without expending a spell slot."
+    }
+  ]
+}

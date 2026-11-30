@@ -1,0 +1,15 @@
+{
+  "id": "holy-aura",
+  "name": "Holy Aura",
+  "source": "SRD 5.2",
+  "level": 8,
+  "school": "Abjuration",
+  "castingTime": "Action",
+  "range": "Self (30-foot Emanation)",
+  "components": { "verbal": true, "somatic": true, "material": "a reliquary worth 1,000+ GP" },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Cleric"],
+  "description": "For the duration, you emit an aura in a 30-foot Emanation. Allies in the aura have Advantage on all saving throws, and other creatures have Disadvantage on attack rolls against them; Fiends and Undead that hit an affected ally must succeed on a Constitution saving throw or be Blinded until the end of their next turn."
+}

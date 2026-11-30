@@ -1,0 +1,16 @@
+{
+  "id": "shillelagh",
+  "name": "Shillelagh",
+  "source": "SRD 5.2",
+  "level": 0,
+  "school": "Transmutation",
+  "castingTime": "Bonus Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": true, "material": "mistletoe" },
+  "duration": "1 minute",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Druid"],
+  "description": "A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a d8 (Force or normal damage).",
+  "higherLevel": "The damage die changes when you reach levels 5 (d10), 11 (d12), and 17 (2d6)."
+}

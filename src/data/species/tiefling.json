@@ -1,0 +1,47 @@
+{
+  "id": "tiefling",
+  "name": "Tiefling",
+  "source": "SRD 5.2",
+  "creatureType": "Humanoid",
+  "sizeOptions": ["Medium", "Small"],
+  "speed": 30,
+  "darkvision": 60,
+  "description": "Touched by the Lower Planes, tieflings carry an unmistakable planar legacy that grants elemental resistance and innate spellcasting.",
+  "traits": [
+    {
+      "name": "Darkvision",
+      "description": "You have Darkvision with a range of 60 feet."
+    },
+    {
+      "name": "Fiendish Legacy",
+      "description": "You are the recipient of a legacy that grants you supernatural abilities (Abyssal, Chthonic, or Infernal). Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it."
+    },
+    {
+      "name": "Otherworldly Presence",
+      "description": "You know the Thaumaturgy cantrip, using the same spellcasting ability you chose for your Fiendish Legacy."
+    }
+  ],
+  "lineages": [
+    {
+      "id": "abyssal",
+      "name": "Abyssal",
+      "level1Benefit": "You have Resistance to Poison damage and know the Poison Spray cantrip.",
+      "level3Spell": "Ray of Sickness",
+      "level5Spell": "Hold Person"
+    },
+    {
+      "id": "chthonic",
+      "name": "Chthonic",
+      "level1Benefit": "You have Resistance to Necrotic damage and know the Chill Touch cantrip.",
+      "level3Spell": "False Life",
+      "level5Spell": "Ray of Enfeeblement"
+    },
+    {
+      "id": "infernal",
+      "name": "Infernal",
+      "level1Benefit": "You have Resistance to Fire damage and know the Fire Bolt cantrip.",
+      "level3Spell": "Hellish Rebuke",
+      "level5Spell": "Darkness"
+    }
+  ]
+}

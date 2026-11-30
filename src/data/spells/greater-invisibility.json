@@ -1,0 +1,15 @@
+{
+  "id": "greater-invisibility",
+  "name": "Greater Invisibility",
+  "source": "SRD 5.2",
+  "level": 4,
+  "school": "Illusion",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Concentration, up to 1 minute",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Wizard"],
+  "description": "A creature you touch has the Invisible condition until the spell ends."
+}

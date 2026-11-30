@@ -1,0 +1,20 @@
+{
+  "id": "cure-wounds",
+  "name": "Cure Wounds",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Abjuration",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": null
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger"],
+  "description": "A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.",
+  "higherLevel": "The healing increases by 2d8 for each spell slot level above 1."
+}

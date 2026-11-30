@@ -1,0 +1,15 @@
+{
+  "id": "plane-shift",
+  "name": "Plane Shift",
+  "source": "SRD 5.2",
+  "level": 7,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "a forked, metal rod worth 250+ GP attuned to a plane of existence" },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Cleric", "Druid", "Sorcerer", "Warlock", "Wizard"],
+  "description": "You and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. Alternatively, you can use this spell to banish an unwilling creature to another plane on a melee spell attack hit and failed Charisma saving throw."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "thunderwave",
+  "name": "Thunderwave",
+  "source": "SRD 5.2",
+  "level": 1,
+  "school": "Evocation",
+  "castingTime": "Action",
+  "range": "Self (15-foot Cube)",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Druid", "Sorcerer", "Wizard"],
+  "description": "You unleash a wave of thunderous energy. Each creature in a 15-foot Cube originating from you makes a Constitution saving throw. On a failed save, a creature takes 2d8 Thunder damage and is pushed 10 feet away from you (half damage and no push on a success).",
+  "higherLevel": "The damage increases by 1d8 for each spell slot level above 1."
+}

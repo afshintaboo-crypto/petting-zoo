@@ -1,0 +1,15 @@
+{
+  "id": "wish",
+  "name": "Wish",
+  "source": "SRD 5.2",
+  "level": 9,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "Self",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Wizard"],
+  "description": "Wish is the mightiest spell a mortal creature can cast. By simply speaking aloud, you can alter the very foundations of reality in accord with your desires, including duplicating any other spell of level 8 or lower."
+}

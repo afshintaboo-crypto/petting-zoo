@@ -1,0 +1,15 @@
+{
+  "id": "teleport",
+  "name": "Teleport",
+  "source": "SRD 5.2",
+  "level": 7,
+  "school": "Conjuration",
+  "castingTime": "Action",
+  "range": "10 feet",
+  "components": { "verbal": true, "somatic": false, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Wizard"],
+  "description": "This spell instantly transports you and up to eight willing creatures of your choice within range to a destination you select."
+}

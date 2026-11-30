@@ -1,0 +1,16 @@
+{
+  "id": "fly",
+  "name": "Fly",
+  "source": "SRD 5.2",
+  "level": 3,
+  "school": "Transmutation",
+  "castingTime": "Action",
+  "range": "Touch",
+  "components": { "verbal": true, "somatic": true, "material": "a feather" },
+  "duration": "Concentration, up to 10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Sorcerer", "Warlock", "Wizard"],
+  "description": "You touch a willing creature. The target gains a Fly Speed of 60 feet for the duration. When the spell ends, the target falls if it is still aloft, unless it can stop the fall.",
+  "higherLevel": "You can target one additional creature for each spell slot level above 3."
+}

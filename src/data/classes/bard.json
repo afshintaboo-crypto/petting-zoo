@@ -1,0 +1,195 @@
+{
+  "id": "bard",
+  "name": "Bard",
+  "source": "SRD 5.2",
+  "description": "An inspiring polymath who weaves magic through words, music, and performance to bolster allies and confound foes.",
+  "hitDie": 8,
+  "primaryAbilities": ["CHA"],
+  "savingThrowProficiencies": ["DEX", "CHA"],
+  "armorTraining": ["Light"],
+  "weaponProficiencies": ["Simple"],
+  "skillChoices": {
+    "count": 3,
+    "options": [
+      "Acrobatics",
+      "Animal Handling",
+      "Arcana",
+      "Athletics",
+      "Deception",
+      "History",
+      "Insight",
+      "Intimidation",
+      "Investigation",
+      "Medicine",
+      "Nature",
+      "Perception",
+      "Performance",
+      "Persuasion",
+      "Religion",
+      "Sleight of Hand",
+      "Stealth",
+      "Survival"
+    ]
+  },
+  "asiLevels": [4, 8, 12, 16, 19],
+  "subclasses": [
+    {
+      "id": "lore",
+      "name": "College of Lore",
+      "description": "Gathers knowledge from ancient tomes and folk tales, using Cutting Words and Magical Discoveries to master any situation.",
+      "features": [
+        {
+          "level": 3,
+          "name": "Bonus Proficiencies",
+          "description": "You gain proficiency with three skills of your choice."
+        },
+        {
+          "level": 3,
+          "name": "Cutting Words",
+          "description": "As a Reaction when a creature within 60 feet makes an attack roll, ability check, or damage roll, you can expend a Bardic Inspiration die and subtract the roll from the creature's roll."
+        },
+        {
+          "level": 6,
+          "name": "Magical Discoveries",
+          "description": "You learn two spells of your choice from the Cleric, Druid, or Wizard spell list of a level for which you have spell slots."
+        },
+        {
+          "level": 14,
+          "name": "Peerless Skill",
+          "description": "When you make an ability check or attack roll and fail, you can expend one use of Bardic Inspiration, roll the die, and add it to the roll, potentially turning failure into success."
+        }
+      ]
+    }
+  ],
+  "spellcasting": {
+    "ability": "CHA",
+    "focus": "Musical Instrument",
+    "ritualCasting": true,
+    "cantripsAtLevel1": 2,
+    "preparedSpellsAtLevel1": 4,
+    "level1SpellSlots": 2,
+    "cantripsByLevel": [2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+    "preparedSpellsByLevel": [4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 16, 17, 18, 19, 20, 20, 21, 22, 22],
+    "spellSlotsByLevel": {
+      "1": [2],
+      "2": [3],
+      "3": [4, 2],
+      "4": [4, 3],
+      "5": [4, 3, 2],
+      "6": [4, 3, 3],
+      "7": [4, 3, 3, 1],
+      "8": [4, 3, 3, 2],
+      "9": [4, 3, 3, 3, 1],
+      "10": [4, 3, 3, 3, 2],
+      "11": [4, 3, 3, 3, 2, 1],
+      "12": [4, 3, 3, 3, 2, 1],
+      "13": [4, 3, 3, 3, 2, 1, 1],
+      "14": [4, 3, 3, 3, 2, 1, 1],
+      "15": [4, 3, 3, 3, 2, 1, 1, 1],
+      "16": [4, 3, 3, 3, 2, 1, 1, 1],
+      "17": [4, 3, 3, 3, 2, 1, 1, 1, 1],
+      "18": [4, 3, 3, 3, 3, 1, 1, 1, 1],
+      "19": [4, 3, 3, 3, 3, 2, 1, 1, 1],
+      "20": [4, 3, 3, 3, 3, 2, 2, 1, 1]
+    }
+  },
+  "startingEquipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Leather Armor",
+        "Daggers (2)",
+        "Musical Instrument",
+        "Entertainer's Pack"
+      ],
+      "gold": 19
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 90
+    }
+  ],
+  "features": [
+    {
+      "level": 1,
+      "name": "Bardic Inspiration",
+      "description": "As a Bonus Action, grant an ally within 60 feet a Bardic Inspiration die (d6, scaling at levels 5, 10, and 15) usable within 1 hour to add to a D20 Test."
+    },
+    {
+      "level": 1,
+      "name": "Spellcasting",
+      "description": "You cast Bard spells using Charisma, preparing a daily list of spells from the Bard spell list."
+    },
+    {
+      "level": 2,
+      "name": "Expertise",
+      "description": "You gain Expertise in two of your skill proficiencies of your choice."
+    },
+    {
+      "level": 2,
+      "name": "Jack of All Trades",
+      "description": "You can add half your Proficiency Bonus (round down) to any ability check you make that uses a skill proficiency you lack."
+    },
+    {
+      "level": 3,
+      "name": "Bard Subclass",
+      "description": "You gain a Bard subclass of your choice, representing your specialized artistic tradition."
+    },
+    {
+      "level": 4,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 5,
+      "name": "Font of Inspiration",
+      "description": "You regain all expended uses of Bardic Inspiration when you finish a Short or Long Rest, and you can expend a spell slot to regain one use."
+    },
+    {
+      "level": 7,
+      "name": "Countercharm",
+      "description": "As a Reaction when you or a creature within 30 feet fails a save against an effect that applies Charmed or Frightened, you can grant a reroll with Advantage."
+    },
+    {
+      "level": 8,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 9,
+      "name": "Expertise",
+      "description": "You gain Expertise in two more of your skill proficiencies of your choice."
+    },
+    {
+      "level": 10,
+      "name": "Magical Secrets",
+      "description": "Whenever you reach a Bard level that increases your prepared spells, you can choose any of your new prepared spells from the Bard, Cleric, Druid, or Wizard spell lists."
+    },
+    {
+      "level": 12,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 16,
+      "name": "Ability Score Improvement",
+      "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 18,
+      "name": "Superior Inspiration",
+      "description": "When you roll Initiative and have fewer than two uses of Bardic Inspiration, you regain expended uses until you have two."
+    },
+    {
+      "level": 19,
+      "name": "Epic Boon",
+      "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+    },
+    {
+      "level": 20,
+      "name": "Words of Creation",
+      "description": "You always have Power Word Heal and Power Word Kill prepared, and can target a second creature within 10 feet of the first when casting them."
+    }
+  ]
+}

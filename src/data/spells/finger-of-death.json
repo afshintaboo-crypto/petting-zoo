@@ -1,0 +1,15 @@
+{
+  "id": "finger-of-death",
+  "name": "Finger of Death",
+  "source": "SRD 5.2",
+  "level": 7,
+  "school": "Necromancy",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "classes": ["Sorcerer", "Warlock", "Wizard"],
+  "description": "You send negative energy coursing through a creature that you can see within range, causing it searing pain. The target makes a Constitution saving throw, taking 7d8 + 30 Necrotic damage on a failed save or half as much on a success. A Humanoid killed by this spell rises at the start of your next turn as a Zombie under your command."
+}

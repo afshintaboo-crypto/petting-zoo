@@ -1,0 +1,16 @@
+{
+  "id": "dominate-monster",
+  "name": "Dominate Monster",
+  "source": "SRD 5.2",
+  "level": 8,
+  "school": "Enchantment",
+  "castingTime": "Action",
+  "range": "60 feet",
+  "components": { "verbal": true, "somatic": true, "material": null },
+  "duration": "Concentration, up to 1 hour",
+  "concentration": true,
+  "ritual": false,
+  "classes": ["Bard", "Sorcerer", "Warlock", "Wizard"],
+  "description": "One creature you can see within range must succeed on a Wisdom saving throw (with Advantage if you or your allies are fighting it) or have the Charmed condition for the duration. While Charmed, you have a telepathic link with it and can command its actions.",
+  "higherLevel": "The duration increases to 8 hours when cast with a level 9 spell slot."
+}

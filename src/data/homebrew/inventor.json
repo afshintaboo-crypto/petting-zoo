@@ -1,0 +1,292 @@
+{
+  "name": "Inventor (2024 Modernized)",
+  "sourceTag": "homebrew",
+  "classes": [
+    {
+      "id": "inventor",
+      "name": "Inventor",
+      "source": "Homebrew",
+      "sourceTag": "homebrew",
+      "description": "A master of arcane engineering who channels magic through tools, infuses mundane gear with wondrous properties, and fields bespoke inventions.",
+      "hitDie": 8,
+      "primaryAbilities": ["INT"],
+      "savingThrowProficiencies": ["CON", "INT"],
+      "armorTraining": ["Light", "Medium", "Shields"],
+      "weaponProficiencies": ["Simple"],
+      "skillChoices": {
+        "count": 2,
+        "options": [
+          "Arcana",
+          "History",
+          "Investigation",
+          "Medicine",
+          "Nature",
+          "Perception",
+          "Sleight of Hand"
+        ]
+      },
+      "asiLevels": [4, 8, 12, 16, 19],
+      "spellcasting": {
+        "ability": "INT",
+        "focus": "Thieves' Tools or Artisan's Tools",
+        "ritualCasting": true,
+        "cantripsAtLevel1": 2,
+        "preparedSpellsAtLevel1": 2,
+        "level1SpellSlots": 2,
+        "cantripsByLevel": [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4],
+        "preparedSpellsByLevel": [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15],
+        "spellSlotsByLevel": {
+          "1": [2],
+          "2": [2],
+          "3": [3],
+          "4": [3],
+          "5": [4, 2],
+          "6": [4, 2],
+          "7": [4, 3],
+          "8": [4, 3],
+          "9": [4, 3, 2],
+          "10": [4, 3, 2],
+          "11": [4, 3, 3],
+          "12": [4, 3, 3],
+          "13": [4, 3, 3, 1],
+          "14": [4, 3, 3, 1],
+          "15": [4, 3, 3, 2],
+          "16": [4, 3, 3, 2],
+          "17": [4, 3, 3, 3, 1],
+          "18": [4, 3, 3, 3, 1],
+          "19": [4, 3, 3, 3, 2],
+          "20": [4, 3, 3, 3, 2]
+        }
+      },
+      "resourcePools": [
+        {
+          "id": "infusion-slots",
+          "name": "Active Infusions",
+          "minLevel": 2,
+          "maxByLevel": [0, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6],
+          "resetOn": "long",
+          "description": "Maximum number of infused magic items you can maintain at once. Reconfigured on a Long Rest."
+        },
+        {
+          "id": "flash-of-genius",
+          "name": "Flash of Genius",
+          "minLevel": 7,
+          "abilityModifier": "INT",
+          "minMax": 1,
+          "resetOn": "long",
+          "description": "Add your Intelligence modifier as a Reaction to an ability check or saving throw within 30 feet. Resets on a Long Rest."
+        },
+        {
+          "id": "spell-storing-item",
+          "name": "Spell-Storing Item",
+          "minLevel": 11,
+          "max": 1,
+          "resetOn": "long",
+          "description": "Imbue an object with a 1st- or 2nd-level Inventor spell (usable 2x INT modifier times). Resets on a Long Rest."
+        }
+      ],
+      "startingEquipmentOptions": [
+        {
+          "label": "Option A",
+          "items": [
+            "Scale Mail",
+            "Light Crossbow",
+            "Bolts (20)",
+            "Daggers (2)",
+            "Dungeoneer's Pack"
+          ],
+          "gold": 15
+        },
+        {
+          "label": "Option B",
+          "items": [
+            "Studded Leather Armor",
+            "Quarterstaff",
+            "Dungeoneer's Pack"
+          ],
+          "gold": 25
+        },
+        {
+          "label": "Option C",
+          "items": [],
+          "gold": 150
+        }
+      ],
+      "subclasses": [
+        {
+          "id": "battle-smith",
+          "name": "Battle Smith",
+          "sourceTag": "homebrew",
+          "description": "Combat engineers who wield martial weapons with intellect and fight alongside a loyal Steel Defender construct.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Battle Ready",
+              "description": "You gain proficiency with Martial weapons. When you attack with a magic weapon, you can use your Intelligence modifier, instead of Strength or Dexterity, for the attack and damage rolls."
+            },
+            {
+              "level": 3,
+              "name": "Steel Defender",
+              "description": "You forge a Medium Steel Defender construct (AC 15, HP 2 + INT mod + 5x Inventor level). It acts on your turn, taking the Dodge action unless you use your Bonus Action to command it to move and use Force-Empowered Rend (1d8 + PB Force damage) or Repair. It can also use its Reaction (Deflect Attack) to impose Disadvantage on an attack roll against an ally within 5 feet."
+            },
+            {
+              "level": 5,
+              "name": "Extra Attack",
+              "description": "You can attack twice, rather than once, whenever you take the Attack action on your turn."
+            },
+            {
+              "level": 9,
+              "name": "Arcane Jolt",
+              "description": "When you hit a target with a magic weapon attack or your Steel Defender hits a target, you can channel arcane energy to either deal an extra 2d6 Force damage or restore 2d6 Hit Points to one creature within 30 feet of the target (INT modifier uses per Long Rest)."
+            },
+            {
+              "level": 15,
+              "name": "Improved Defender",
+              "description": "Your Arcane Jolt increases to 4d6 damage or healing. Your Steel Defender gains a +2 bonus to AC, and whenever it uses Deflect Attack, the attacker takes Force damage equal to 1d4 + your Intelligence modifier."
+            }
+          ]
+        },
+        {
+          "id": "artillerist",
+          "name": "Artillerist",
+          "sourceTag": "homebrew",
+          "description": "Arcane ordnance specialists who deploy mobile Eldritch Cannons and channel explosive magic through an Arcane Firearm.",
+          "features": [
+            {
+              "level": 3,
+              "name": "Eldritch Cannon",
+              "description": "Using Woodcarver's or Smith's Tools, you can magically create a Small or Tiny Eldritch Cannon (Flamethrower 2d8 Fire in 15-ft cone, Force Ballista 2d8 Force + 5-ft push, or Protector 1d8 + INT mod Temporary HP in 10-ft aura). As a Bonus Action, you can activate the cannon within 60 feet. Once per Long Rest for free, or by expending a spell slot."
+            },
+            {
+              "level": 5,
+              "name": "Arcane Firearm",
+              "description": "You carve sigils into a wand, staff, or rod to turn it into an Arcane Firearm. When you cast an Inventor spell through it, roll a d8 and add the number rolled to one of the spell's damage rolls."
+            },
+            {
+              "level": 9,
+              "name": "Explosive Cannon",
+              "description": "Every Eldritch Cannon damage roll and Temporary HP roll increases by 1d8. As an Action, you can command a cannon within 60 feet to detonate, dealing 3d8 Force damage in a 20-foot-radius sphere (Dexterity save for half)."
+            },
+            {
+              "level": 15,
+              "name": "Fortified Position",
+              "description": "You can have two Eldritch Cannons active at the same time (commanding both with the same Bonus Action), and you and your allies have Half Cover while within 10 feet of a cannon you create."
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "level": 1,
+          "name": "Magical Tinkering",
+          "description": "As an Action, touch a Tiny nonmagical object to imbue it with a minor magical property: 5-foot Bright Light, a 6-second recorded message, a faint odor or sound, or a static visual effect. You can maintain a number of objects equal to your Intelligence modifier (minimum 1)."
+        },
+        {
+          "level": 1,
+          "name": "Spellcasting",
+          "description": "You prepare and cast Inventor spells using Intelligence, using Thieves' Tools or Artisan's Tools as your Spellcasting Focus. You can cast Inventor spells as Rituals if they have the Ritual tag."
+        },
+        {
+          "level": 2,
+          "name": "Infuse Item",
+          "description": "You learn 4 Infusion plans (such as Enhanced Defense, Enhanced Weapon, Repeating Shot, Bag of Holding, or Mind Sharpener) and can infuse 2 items at the end of a Long Rest. Infusions scale in number (3 at Lv 6, 4 at Lv 10, 5 at Lv 14, 6 at Lv 18) and potency as you level."
+        },
+        {
+          "level": 3,
+          "name": "Inventor Specialization",
+          "description": "You choose an Inventor Specialization subclass (Battle Smith or Artillerist), gaining specialized features at levels 3, 5, 9, and 15."
+        },
+        {
+          "level": 3,
+          "name": "The Right Tool for the Job",
+          "description": "With Thieves' Tools or Artisan's Tools in hand, you can spend 1 hour (or 10 minutes as part of a Short Rest) to magically create one set of Artisan's Tools in an unoccupied space within 5 feet."
+        },
+        {
+          "level": 4,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 5,
+          "name": "Specialization Feature",
+          "description": "You gain your Specialization's level 5 feature (Extra Attack or Arcane Firearm)."
+        },
+        {
+          "level": 6,
+          "name": "Tool Expertise",
+          "description": "Your Proficiency Bonus is doubled for any ability check you make that uses your proficiency with a tool. You also learn 2 more Infusion plans and can maintain 3 Active Infusions."
+        },
+        {
+          "level": 7,
+          "name": "Flash of Genius",
+          "description": "When you or another creature you can see within 30 feet makes an ability check or saving throw, you can use your Reaction to add your Intelligence modifier (minimum +1) to the roll. You can use this a number of times equal to your Intelligence modifier (minimum 1) per Long Rest."
+        },
+        {
+          "level": 8,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 9,
+          "name": "Specialization Feature",
+          "description": "You gain your Specialization's level 9 feature (Arcane Jolt or Explosive Cannon)."
+        },
+        {
+          "level": 10,
+          "name": "Magic Item Adept",
+          "description": "You can attune to up to 4 magic items at once. Crafting a Common or Uncommon magic item takes you a quarter of the normal time and half the gold. You can maintain 4 Active Infusions."
+        },
+        {
+          "level": 11,
+          "name": "Spell-Storing Item",
+          "description": "When you finish a Long Rest, you can touch one Simple or Martial weapon or Spellcasting Focus and store a 1st- or 2nd-level Inventor spell in it. While holding the object, a creature can take an Action to produce the spell's effect using your spellcasting ability up to twice your Intelligence modifier times."
+        },
+        {
+          "level": 12,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 13,
+          "name": "Masterwork Upgrades",
+          "description": "Whenever you finish a Long Rest, you can reinforce one of your Active Infusions with a temporary arcane ward, granting its wearer or wielder Advantage on saving throws against spells for the first 10 minutes after rolling Initiative."
+        },
+        {
+          "level": 14,
+          "name": "Magic Item Savant",
+          "description": "You can attune to up to 5 magic items at once, and you ignore all class, species, spell, and level requirements on the attunement to or use of magic items. You can maintain 5 Active Infusions."
+        },
+        {
+          "level": 15,
+          "name": "Specialization Feature",
+          "description": "You gain your Specialization's level 15 feature (Improved Defender or Fortified Position)."
+        },
+        {
+          "level": 16,
+          "name": "Ability Score Improvement",
+          "description": "You gain the Ability Score Improvement feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 17,
+          "name": "Arcane Overload",
+          "description": "You gain 5th-level Inventor spell slots. When you cast an Inventor spell using a 4th- or 5th-level slot, you can grant one creature affected by or within 10 feet of you Temporary Hit Points equal to 2d6 + your Intelligence modifier."
+        },
+        {
+          "level": 18,
+          "name": "Magic Item Master",
+          "description": "You can attune to up to 6 magic items at once, and you can maintain 6 Active Infusions simultaneously."
+        },
+        {
+          "level": 19,
+          "name": "Epic Boon",
+          "description": "You gain an Epic Boon feat or another feat of your choice for which you qualify."
+        },
+        {
+          "level": 20,
+          "name": "Soul of Artifice",
+          "description": "You gain a +1 bonus to all saving throws for each magic item to which you are currently attuned. Additionally, if you are reduced to 0 Hit Points but not killed outright, you can use your Reaction to end one of your Active Infusions, causing you to drop to 1 Hit Point instead."
+        }
+      ]
+    }
+  ]
+}

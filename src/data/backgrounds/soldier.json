@@ -1,0 +1,47 @@
+{
+  "id": "soldier",
+  "name": "Soldier",
+  "source": "SRD 5.2",
+  "description": "You began training for war as soon as you reached adulthood, drilling in disciplined formations and martial tactics.",
+  "abilityScoreBoost": {
+    "choices": ["STR", "DEX", "CON"],
+    "options": [
+      {
+        "label": "+2 to one and +1 to another",
+        "distribution": [2, 1]
+      },
+      {
+        "label": "+1 to all three",
+        "distribution": [1, 1, 1]
+      }
+    ]
+  },
+  "originFeat": {
+    "id": "savage-attacker",
+    "name": "Savage Attacker",
+    "category": "Origin",
+    "description": "Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target."
+  },
+  "skillProficiencies": ["Athletics", "Intimidation"],
+  "toolProficiency": "Gaming Set (one of your choice)",
+  "equipmentOptions": [
+    {
+      "label": "Option A",
+      "items": [
+        "Spear",
+        "Shortbow",
+        "Arrows (20)",
+        "Gaming Set (same as proficiency)",
+        "Healer's Kit",
+        "Quiver",
+        "Traveler's Clothes"
+      ],
+      "gold": 14
+    },
+    {
+      "label": "Option B",
+      "items": [],
+      "gold": 50
+    }
+  ]
+}
